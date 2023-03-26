@@ -17,10 +17,10 @@ Taper's Section is a free cloud-based live concert library. It is a mobile appli
 
 As a Taper's Section user, you can browse concerts by band. This allows you to:
 
-see when they are online,
-send messages
-see what games they are playing,
-purchase games for them,
+* see which artists are available to listen to,
+* see what games they are playing,
+* purchase games for them,
+
 and many more options.
 
 ### Prerequisites
@@ -30,4 +30,3 @@ To be able to browse bands, you need to be logged into your Taper's Section acco
 ### Steps
 
 1. Open the Taper's Section client.
-
