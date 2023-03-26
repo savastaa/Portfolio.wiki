@@ -4,7 +4,7 @@ Here you will find samples of my work, which includes infographics, diagrams, an
 
 # Table of Contents
 
-1. [Getting Started With Taper's Section](#https://github.com/savastaa/Portfolio/wiki/Getting-Started-With-Taper's-Section)
+1. [Getting Started With Taper's Section](https://github.com/savastaa/Portfolio/wiki/Getting-Started-With-Taper's-Section)
 2. [Getting Started With Key Collector](#getting-started-with-key-collector)
 
 ## Contact
