@@ -12,4 +12,7 @@ Taper's Section is a free cloud-based live concert library. It is a mobile appli
 * save their favorite artists and shows for easy access
 * create playlists
 
+## How to browse bands
+
+
 
