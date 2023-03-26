@@ -14,5 +14,19 @@ Taper's Section is a free cloud-based live concert library. It is a mobile appli
 
 ## How to browse bands
 
+As a Taper's Section user, you can browse music by band. This allows you to:
 
+see when they are online,
+send messages
+see what games they are playing,
+purchase games for them,
+and many more options.
+
+### Prerequisites
+
+To be able to add friends, you need to be logged into your Steam account.
+
+Steps
+
+Open the Steam client.
 
