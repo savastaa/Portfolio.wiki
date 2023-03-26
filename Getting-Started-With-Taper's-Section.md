@@ -24,9 +24,9 @@ and many more options.
 
 ### Prerequisites
 
-To be able to add friends, you need to be logged into your Steam account.
+To be able to browse bands, you need to be logged into your Taper's Section account.
 
-Steps
+### Steps
 
-Open the Steam client.
+1. Open the Taper's Section client.
 
