@@ -4,7 +4,7 @@ Here you will find samples of my work, which includes infographics, diagrams, an
 
 # Table of Contents
 
-1. [My Topic Title](#My-Topic-Title)
+1. [Getting Started With Taper's Section](#Getting-Started-With-Taper's-Section)
 2. [My Topic Subtitle](#my-topic-subtitle)
 
 ## Contact
