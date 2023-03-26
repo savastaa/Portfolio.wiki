@@ -5,7 +5,7 @@ Here you will find samples of my work, which includes infographics, diagrams, an
 # Table of Contents
 
 1. [Getting Started With Taper's Section](#Getting-Started-With-Taper's-Section)
-2. [My Topic Subtitle](#my-topic-subtitle)
+2. [Getting Started With Key Collector](#getting-started-with-key-collector)
 
 ## Contact
 
