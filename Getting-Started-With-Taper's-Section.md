@@ -17,9 +17,9 @@ Taper's Section is a free cloud-based live concert library. It is a mobile appli
 
 As a Taper's Section user, you can browse concerts by band. This allows you to:
 
-* see which artists are available to listen to,
-* see what games they are playing,
-* purchase games for them,
+* see which artists are on the platform,
+* narrow down results by first number or letter of artist,
+* see concerts sorted by year beginning with the most recent,
 
 and many more options.
 
