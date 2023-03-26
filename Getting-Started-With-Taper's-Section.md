@@ -3,7 +3,7 @@
 In this topic you will learn how to get started with Taper's Section. Here are the features this guide is going to cover:
 
 1. [What is Taper's Section](https://github.com/savastaa/Portfolio/wiki/Getting-Started-With-Taper's-Section#what-is-tapers-section-and-what-is-it-used-for)
-2. [How to browse bands](https://github.com/savastaa/Portfolio/wiki/Getting-Started-With-Taper's-Section#how-to-browse-bands)
+2. [How to browse bands](#How-to-browse-bands)
 
 ## What is Taper's Section and what is it used for?
 
@@ -15,7 +15,7 @@ Taper's Section is a free cloud-based live concert library. It is a mobile appli
 
 ## How to browse bands
 
-As a Taper's Section user, you can browse music by band. This allows you to:
+As a Taper's Section user, you can browse concerts by band. This allows you to:
 
 see when they are online,
 send messages
