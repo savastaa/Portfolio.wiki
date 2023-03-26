@@ -5,6 +5,7 @@ Here you will find samples of my work, which includes infographics, diagrams, an
 # Table of Contents
 
 
+[savastaa29@gmail.com](mailto:savastaa29@gmail.com)
 
 ~ Anthony Savasta
 
