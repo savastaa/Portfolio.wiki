@@ -4,7 +4,8 @@ In this topic you will learn how to get started with Taper's Section. Here are t
 
 1. [What is Taper's Section?](https://github.com/savastaa/Portfolio/wiki/Getting-Started-With-Taper's-Section#what-is-tapers-section-and-what-is-it-used-for)
 2. [How to browse bands?](#How-to-browse-bands)
-3. [Topic 3](#Topic-)
+3. [How to favorite bands?](#How-to-favorite-bands)
+4. [How to favorite shows?](#How-to-favorite-shows)
 
 ## What is Taper's Section and what is it used for?
 
@@ -38,3 +39,7 @@ To be able to browse bands, you need to be logged into your Taper's Section acco
 3. Click on a beginning number or letter to see all artists that begin with that number or letter.
 
 <img src="https://github.com/savastaa/Portfolio/blob/main/Screen%20Shot%202023-04-02%20at%2012.03.53%20PM.png?raw=true" width="35%" height="35%" />
+
+## How to favorite bands
+
+## How to favorite shows
