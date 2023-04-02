@@ -6,6 +6,8 @@ In this topic you will learn how to get started with Taper's Section. Here are t
 2. [How to browse bands?](#How-to-browse-bands)
 3. [How to favorite bands?](#How-to-favorite-bands)
 4. [How to favorite shows?](#How-to-favorite-shows)
+5. [Topic 5](#Topic-5)
+6. [Topic 6](#Topic-6)
 
 ## What is Taper's Section and what is it used for?
 
@@ -43,3 +45,7 @@ To be able to browse bands, you need to be logged into your Taper's Section acco
 ## How to favorite bands
 
 ## How to favorite shows
+
+## Topic 5
+
+## Topic 6
