@@ -30,3 +30,4 @@ To be able to browse bands, you need to be logged into your Taper's Section acco
 ### Steps
 
 1. Open the Taper's Section client.
+2. 
