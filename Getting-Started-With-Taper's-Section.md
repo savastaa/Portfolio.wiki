@@ -31,4 +31,6 @@ To be able to browse bands, you need to be logged into your Taper's Section acco
 
 1. Open the Taper's Section client.
 2. Click on the footer of the main menu, where it says "Browse" 
-<img src="https://github.com/savastaa/Portfolio/blob/main/Browsing%20Bands.png?raw=true" width="50" height="100" />
+
+
+![](https://github.com/savastaa/Portfolio/blob/main/Screen%20Shot%202023-04-02%20at%2011.49.25%20AM.png?raw=true)
