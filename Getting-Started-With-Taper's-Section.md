@@ -34,4 +34,4 @@ To be able to browse bands, you need to be logged into your Taper's Section acco
 ![](https://github.com/savastaa/Portfolio/blob/main/Screen%20Shot%202023-04-02%20at%2011.49.25%20AM.png?raw=true)
 
 3. Click on a beginning number or letter to see all artists that begin with that number or letter.
-<img src="https://github.com/savastaa/Portfolio/blob/main/Screen%20Shot%202023-04-02%20at%2012.03.53%20PM.png?raw=true" width="50%" height="50%" />
+<img src="https://github.com/savastaa/Portfolio/blob/main/Screen%20Shot%202023-04-02%20at%2012.03.53%20PM.png?raw=true" width="25%" height="25%" />
