@@ -61,9 +61,13 @@ To be able to favorite artists, you need to be logged into your Taper's Section 
 
 <img src="https://github.com/savastaa/Portfolio/blob/main/Screen%20Shot%202023-04-02%20at%2012.03.53%20PM.png?raw=true" width="35%" height="35%" />
 
-4. After an artist is selected shows can be viewed by year or by all from most recent to oldest. 
+4. After an artist is selected shows can be viewed by year or by all from most recent to oldest. Either option brings you to page where an artist can be favorited.
 
 <img src="https://github.com/savastaa/Portfolio/blob/main/Screen%20Shot%202023-04-07%20at%202.57.39%20PM.png?raw=true" width="35%" height="35%" />
+
+5. 
+
+<img src="https://github.com/savastaa/Portfolio/blob/main/Screen%20Shot%202023-04-07%20at%202.57.27%20PM.png?raw=true" width="35%" height="35%" />
 
 ## How to favorite shows
 
