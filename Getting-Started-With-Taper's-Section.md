@@ -69,7 +69,10 @@ To be able to favorite artists, you need to be logged into your Taper's Section 
 
 <img src="https://github.com/savastaa/Portfolio/blob/main/Screen%20Shot%202023-04-07%20at%202.57.27%20PM.png?raw=true" width="35%" height="35%" />
 
-6. 
+
+6. Click on the footer of the main menu, where it says "Bands" and you will be brought to a list of your favorite artists.
+
+<img src="https://github.com/savastaa/Portfolio/blob/main/Screen%20Shot%202023-04-07%20at%203.21.53%20PM.png?raw=true" width="35%" height="35%" />
 
 ## How to favorite shows
 
