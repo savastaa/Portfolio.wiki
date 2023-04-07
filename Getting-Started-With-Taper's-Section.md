@@ -44,6 +44,16 @@ To be able to browse bands, you need to be logged into your Taper's Section acco
 
 ## How to favorite bands
 
+Saving your favorite artists allows you to access them from a special menu.
+
+### Prerequisites
+
+To be able to favorite bands, you need to be logged into your Taper's Section account.
+
+### Steps
+
+1. 
+
 ## How to favorite shows
 
 ## How to download shows for offline listening
