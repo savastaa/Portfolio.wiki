@@ -65,9 +65,11 @@ To be able to favorite artists, you need to be logged into your Taper's Section 
 
 <img src="https://github.com/savastaa/Portfolio/blob/main/Screen%20Shot%202023-04-07%20at%202.57.39%20PM.png?raw=true" width="35%" height="35%" />
 
-5. 
+5. The next page lists the Artist's name as well as all shows for the selected period. Beneath the artist's name press the heart next to the "Band" icon. The heart will change color to red once selected. 
 
 <img src="https://github.com/savastaa/Portfolio/blob/main/Screen%20Shot%202023-04-07%20at%202.57.27%20PM.png?raw=true" width="35%" height="35%" />
+
+6. 
 
 ## How to favorite shows
 
