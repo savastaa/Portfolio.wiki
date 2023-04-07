@@ -11,7 +11,7 @@ In this topic you will learn how to get started with Taper's Section. Here are t
 
 ## What is Taper's Section and what is it used for?
 
-Taper's Section is a free cloud-based live concert library. It is a mobile application which allows its users to:
+Taper's Section is a mobile application that leverages the power of the Etree Internet Archive to provide access to crowd-sourced recordings of shows from many of your favorite bands. It allows its users to:
 
 * stream and download concerts for offline listening
 * save their favorite artists and shows for easy access
