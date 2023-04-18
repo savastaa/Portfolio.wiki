@@ -80,4 +80,12 @@ To be able to favorite artists, you need to be logged into your Taper's Section 
 
 ## How to favorite shows
 
+### Prerequisites
+
+To be able to favorite shows, you need to be logged into your Taper's Section account. 
+
+### Steps
+
+1. 
+
 ## How to download shows for offline listening
