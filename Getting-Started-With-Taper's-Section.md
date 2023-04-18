@@ -51,9 +51,12 @@ To be able to browse bands, you need to be logged into your Taper's Section acco
 
 To be able to listen to shows, you need to be logged into your Taper's Section account.
 
+There are multiple ways to access shows for listening. The steps below are for beginner users who have not favorited artists and/or shows.
+
 ### Steps
 
-
+1. Open the Taper's Section client.
+2. 
 
 ***
 
