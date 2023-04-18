@@ -49,6 +49,10 @@ To be able to browse bands, you need to be logged into your Taper's Section acco
 
 ### Prerequisites
 
+
+***
+
+
 ## How to favorite artists
 
 Saving your favorite artists allows you to access them from a special menu.
@@ -80,6 +84,10 @@ To be able to favorite artists, you need to be logged into your Taper's Section 
 6. Click on the footer of the main menu, where it says "Bands" and you will be brought to a list of your favorite artists.
 
 <img src="https://github.com/savastaa/Portfolio/blob/main/Screen%20Shot%202023-04-07%20at%203.21.53%20PM.png?raw=true" width="35%" height="35%" />
+
+
+***
+
 
 ## How to favorite shows
 
@@ -114,4 +122,12 @@ To be able to favorite shows, you need to be logged into your Taper's Section ac
 
 <img src="https://github.com/savastaa/Portfolio/blob/main/Screen%20Shot%202023-04-18%20at%204.44.27%20PM.png?raw=true" width="35%" height="35%" />
 
+
+***
+
+
 ## How to download shows for offline listening
+
+***
+
+##Summary
