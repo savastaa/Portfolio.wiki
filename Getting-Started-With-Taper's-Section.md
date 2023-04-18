@@ -151,6 +151,14 @@ To be able to favorite shows, you need to be logged into your Taper's Section ac
 
 ## How to download shows for offline listening
 
+### Prerequisites
+
+To be able to download shows for offline listening, you need to be logged into your Taper's Section account. You must also be contacted to a WiFi or cellular network. 
+
+### Steps
+
+1. 
+
 ***
 
 ## Summary
