@@ -49,18 +49,6 @@ To be able to browse bands, you need to be logged into your Taper's Section acco
 
 <img src="https://github.com/savastaa/Portfolio/blob/main/Screen%20Shot%202023-04-02%20at%2012.03.53%20PM.png?raw=true" width="35%" height="35%" />
 
-4. After an artist is selected shows can be viewed by year or by all from most recent to oldest.
-
-<img src="https://github.com/savastaa/Portfolio/blob/main/Screen%20Shot%202023-04-07%20at%202.57.39%20PM.png?raw=true" width="35%" height="35%" />
-
-5. The next page lists the Artist's name as well as all shows for the selected period. Some shows have multiple recording sources. Click on the show you want to download. 
-
-<img src="https://github.com/savastaa/Portfolio/blob/main/Screen%20Shot%202023-04-07%20at%202.57.27%20PM.png?raw=true" width="35%" height="35%" />
-
-6. The next page lists the setlist of the selected show. 
-
-<img src="https://github.com/savastaa/Portfolio/blob/main/Screen%20Shot%202023-04-18%20at%204.30.50%20PM.png?raw=true" width="35%" height="35%" />
-
 
 ***
 
@@ -177,7 +165,19 @@ To be able to download shows for offline listening, you need to be logged into y
 
 ### Steps
 
-1. 
+
+
+4. After an artist is selected shows can be viewed by year or by all from most recent to oldest.
+
+<img src="https://github.com/savastaa/Portfolio/blob/main/Screen%20Shot%202023-04-07%20at%202.57.39%20PM.png?raw=true" width="35%" height="35%" />
+
+5. The next page lists the Artist's name as well as all shows for the selected period. Some shows have multiple recording sources. Click on the show you want to download. 
+
+<img src="https://github.com/savastaa/Portfolio/blob/main/Screen%20Shot%202023-04-07%20at%202.57.27%20PM.png?raw=true" width="35%" height="35%" />
+
+6. The next page lists the setlist of the selected show. 
+
+<img src="https://github.com/savastaa/Portfolio/blob/main/Screen%20Shot%202023-04-18%20at%204.30.50%20PM.png?raw=true" width="35%" height="35%" />
 
 ***
 
