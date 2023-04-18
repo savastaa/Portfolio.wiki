@@ -185,10 +185,11 @@ To be able to download shows for offline listening, you need to be logged into y
 
 <img src="https://github.com/savastaa/Portfolio/blob/main/Screen%20Shot%202023-04-18%20at%204.30.50%20PM.png?raw=true" width="35%" height="35%" />
 
-7. A new window will pop up asking to confirm download. It will also let you know how you're connected to the platform (WiFi or cellular data. 
+7. A new window will pop up asking to confirm download. It will also let you know how you're connected to the platform (WiFi or cellular data. Press 'Yes' to download show. 
 
-<img src="https://github.com/savastaa/Portfolio/blob/main/Screen%20Shot%202023-04-18%20at%204.30.50%20PM.png?raw=true" width="35%" height="35%" />
+<img src="https://github.com/savastaa/Portfolio/blob/main/Screen%20Shot%202023-04-18%20at%205.44.18%20PM.png?raw=true" width="35%" height="35%" />
 
+8. To access your downloaded show , go back to the 'Home' menu and press the 'Offline Shows' tab to show downloaded shows.
 ***
 
 ## Summary
