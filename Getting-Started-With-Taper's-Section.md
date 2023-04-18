@@ -49,6 +49,11 @@ To be able to browse bands, you need to be logged into your Taper's Section acco
 
 ### Prerequisites
 
+To be able to listen to shows, you need to be logged into your Taper's Section account.
+
+### Steps
+
+
 
 ***
 
