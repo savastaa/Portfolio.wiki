@@ -49,7 +49,7 @@ To be able to browse bands, you need to be logged into your Taper's Section acco
 
 ### Prerequisites
 
-To be able to listen to shows, you need to be logged into your Taper's Section account. The steps below are for beginner users who have not favorited artists and/or shows. 
+To be able to listen to shows, you need to be logged into your Taper's Section account. Please note: Settings are automatically set to stream music off Wifi only. In order to stream music using cellular data this option must be turned off. 
 
 ### Steps
 
