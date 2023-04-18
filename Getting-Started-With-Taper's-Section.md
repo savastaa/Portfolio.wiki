@@ -84,7 +84,7 @@ To be able to listen to shows, you need to be logged into your Taper's Section a
 ***
 
 
-## How to favorite artists
+## How to favorite bands
 
 Saving your favorite artists allows you to access them from a special menu.
 
