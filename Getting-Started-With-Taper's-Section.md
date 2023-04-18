@@ -65,11 +65,11 @@ To be able to listen to shows, you need to be logged into your Taper's Section a
 
 <img src="https://github.com/savastaa/Portfolio/blob/main/Screen%20Shot%202023-04-07%20at%202.57.39%20PM.png?raw=true" width="35%" height="35%" />
 
-5. The next page lists the Artist's name as well as all shows for the selected period. Some shows have multiple recording sources. Click on the show you want to favorite. 
+5. The next page lists the Artist's name as well as all shows for the selected period. Some shows have multiple recording sources. Click on the show you want to listen to. 
 
 <img src="https://github.com/savastaa/Portfolio/blob/main/Screen%20Shot%202023-04-07%20at%202.57.27%20PM.png?raw=true" width="35%" height="35%" />
 
-6. The next page lists the setlist of the selected show. At the top of the screen beneath the show's recording source press the heart next to the "Show" icon. The heart will change color to red once selected. 
+6. The next page lists the setlist of the selected show. Select the first song will queue up the entire show. Users can also select a specific song. 
 
 <img src="https://github.com/savastaa/Portfolio/blob/main/Screen%20Shot%202023-04-18%20at%204.30.50%20PM.png?raw=true" width="35%" height="35%" />
 
