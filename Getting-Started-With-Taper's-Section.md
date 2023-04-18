@@ -181,7 +181,11 @@ To be able to download shows for offline listening, you need to be logged into y
 
 <img src="https://github.com/savastaa/Portfolio/blob/main/Screen%20Shot%202023-04-07%20at%202.57.27%20PM.png?raw=true" width="35%" height="35%" />
 
-6. The next page lists the setlist of the selected show. At the top of the screen beneath the show's recording source press the cloud with a down facing arrow. Your download will then begin. 
+6. The next page lists the setlist of the selected show. At the top of the screen beneath the show's recording source press the cloud with a down facing arrow. 
+
+<img src="https://github.com/savastaa/Portfolio/blob/main/Screen%20Shot%202023-04-18%20at%204.30.50%20PM.png?raw=true" width="35%" height="35%" />
+
+7. A new window will pop up asking to confirm download. It will also let you know how you're connected to the platform (WiFi or cellular data. 
 
 <img src="https://github.com/savastaa/Portfolio/blob/main/Screen%20Shot%202023-04-18%20at%204.30.50%20PM.png?raw=true" width="35%" height="35%" />
 
