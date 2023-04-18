@@ -198,3 +198,7 @@ To be able to download shows for offline listening, you need to be logged into y
 ## Summary
 
 Thanks to Taper's Section, you can enjoy a live concert experience on your iPhone or Android phone. New shows are regularly added. 
+
+**Need help with something?**
+
+Contact [savastaa29@gmail.com](mailto:savastaa29@gmail.com)
