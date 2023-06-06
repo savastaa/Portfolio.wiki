@@ -4,7 +4,7 @@ In this topic you will learn how to get started with Key Collector. Here are the
 
 1. [What is Key Collector?](#what-is-key-collector-and-what-is-it-used-for)
 
-2. [How to browse bands?](#How-to-browse-bands)
+2. [How to search for comics?](#How-to-search-for-comics)
 3. [How to listen to shows?](#How-to-listen-to-shows)
 4. [How to favorite bands?](#How-to-favorite-bands)
 5. [How to favorite shows?](#How-to-favorite-shows)
@@ -16,4 +16,6 @@ Key Collector Comics is a database focused on key issues of importance like firs
 
 * Search by comic, series, artist, and other filters.
 * Track the value of your collection.
-* 
+* Get access to the latest comic book news, analysis, and trends. 
+
+## How to search for comics
