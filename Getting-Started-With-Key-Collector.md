@@ -5,9 +5,9 @@ In this topic you will learn how to get started with Key Collector. Here are the
 1. [What is Key Collector?](#what-is-key-collector-and-what-is-it-used-for)
 2. [How to search for comics?](#How-to-search-for-comics)
 3. [How to add issues to your collection?](#How-to-add-issues-to-your-collection)
-4. [How to favorite bands?](#How-to-favorite-bands)
-5. [How to favorite shows?](#How-to-favorite-shows)
-6. [How to download shows for offline listening?](#How-to-download-shows-for-offline-listening)
+4. [How to save wanted issues?](#How-to-save-wanted-issues)
+5. [How to mark issues as sold?](#How-to-mark-issues-as-sold)
+6. [How to search issues via eBay?](#How-to-search-issues-via-eBay)
 
 ## What is Key Collector and what is it used for?
 
@@ -24,3 +24,25 @@ Key Collector Comics is a database focused on key issues of importance like firs
 ***
 
 ## How to add issues to your collection
+
+
+
+***
+
+## How to save wanted issues
+
+
+
+***
+
+## How to mark issues as saved
+
+
+
+***
+
+## How to search issues via eBay
+
+
+
+***
