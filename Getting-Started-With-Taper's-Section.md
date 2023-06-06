@@ -2,7 +2,7 @@
 
 In this topic you will learn how to get started with Taper's Section. Here are the features this guide is going to cover:
 
-1. [What is Taper's Section?](https://github.com/savastaa/Portfolio/wiki/Getting-Started-With-Taper's-Section#what-is-tapers-section-and-what-is-it-used-for)
+1. [What is Taper's Section?](#what-is-tapers-section-and-what-is-it-used-for)
 2. [How to browse bands?](#How-to-browse-bands)
 3. [How to listen to shows?](#How-to-listen-to-shows)
 4. [How to favorite bands?](#How-to-favorite-bands)
