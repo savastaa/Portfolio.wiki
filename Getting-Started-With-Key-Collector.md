@@ -19,4 +19,8 @@ Key Collector Comics is a database focused on key issues of importance like firs
 
 ## How to search for comics
 
+
+
+***
+
 ## How to add issues to your collection
