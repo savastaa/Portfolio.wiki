@@ -3,7 +3,6 @@
 In this topic you will learn how to get started with Key Collector. Here are the features this guide is going to cover:
 
 1. [What is Key Collector?](#what-is-key-collector-and-what-is-it-used-for)
-
 2. [How to search for comics?](#How-to-search-for-comics)
 3. [How to listen to shows?](#How-to-listen-to-shows)
 4. [How to favorite bands?](#How-to-favorite-bands)
