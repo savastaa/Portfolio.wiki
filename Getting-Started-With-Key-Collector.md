@@ -4,9 +4,7 @@ In this topic you will learn how to get started with Key Collector. Here are the
 
 1. [What is Key Collector?](#what-is-key-collector-and-what-is-it-used-for)
 2. [How to search for comics?](#How-to-search-for-comics)
-
 3. [How to add issues to your collection?](#How-to-add-issues-to-your-collection)
-
 4. [How to favorite bands?](#How-to-favorite-bands)
 5. [How to favorite shows?](#How-to-favorite-shows)
 6. [How to download shows for offline listening?](#How-to-download-shows-for-offline-listening)
