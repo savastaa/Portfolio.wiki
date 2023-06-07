@@ -19,6 +19,10 @@ Key Collector Comics is a database focused on key issues of importance like firs
 
 ## How to search for comics
 
+### Steps
+
+1. Open the Key Collector application
+2. Go to the search field
 
 
 ***
