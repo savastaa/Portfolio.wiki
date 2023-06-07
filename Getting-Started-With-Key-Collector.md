@@ -23,6 +23,11 @@ Key Collector Comics is a database focused on key issues of importance like firs
 
 1. Open the Key Collector application
 2. Go to the search field
+<img src="https://github.com/savastaa/Portfolio/blob/main/How%20to%20search.jpg?raw=true" width="50%" height="50%" />
+
+3. Write the name of the comic series (default search filter) and press enter
+
+If the series is available in Key Collector, it will show up on the screen.
 
 
 ***
