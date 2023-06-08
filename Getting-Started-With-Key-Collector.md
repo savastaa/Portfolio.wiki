@@ -45,10 +45,10 @@ To be able to add issues to your collection, you need to be logged into your Key
 
 1. Search for the issue you want to add to your collection (You can use [How to search for comics?](https://github.com/savastaa/Portfolio/wiki/Getting-Started-With-Key-Collector#How-to-search-for-comics) for reference)
 2. Tap 
-<img src="https://github.com/savastaa/Portfolio/blob/main/Own.jpg?raw=true" width="50%" height="50%" />
+<img src="https://github.com/savastaa/Portfolio/blob/main/Own%20Issue.jpg?raw=true" width="50%" height="50%" />
 
 3.
-<img src="https://github.com/savastaa/Portfolio/blob/main/Own%202.jpg?raw=true" width="40%" height="40%" />
+<img src="https://github.com/savastaa/Portfolio/blob/main/Own%20Issue%202.jpg?raw=true" width="40%" height="40%" />
 
 ***
 
