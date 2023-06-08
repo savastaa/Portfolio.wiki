@@ -62,3 +62,11 @@ To be able to add issues to your collection, you need to be logged into your Key
 ## How to search issues via eBay
 
 ***
+
+## Summary
+
+Thanks to Key Collector, you can BLANK on your iPhone or Android phone. SOMETHING ELSE. 
+
+**Need help with something?**
+
+Contact [savastaa29@gmail.com](mailto:savastaa29@gmail.com)
