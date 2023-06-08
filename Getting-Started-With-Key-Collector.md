@@ -33,8 +33,6 @@ Slide your finger across the search menu to search by different filters.
 
 <img src="https://github.com/savastaa/Portfolio/blob/main/How%20to%20search%20filter.jpg?raw=true" width="50%" height="50%" />
 
-
-
 ***
 
 ## How to add issues to your collection
@@ -44,6 +42,8 @@ Slide your finger across the search menu to search by different filters.
 To be able to add issues to your collection, you need to be logged into your Key Collector account.
 
 ### Steps
+
+1. 
 
 ***
 
