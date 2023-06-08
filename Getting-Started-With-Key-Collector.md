@@ -48,7 +48,7 @@ To be able to add issues to your collection, you need to be logged into your Key
 <img src="https://github.com/savastaa/Portfolio/blob/main/Own.jpg?raw=true" width="50%" height="50%" />
 
 3.
-<img src="https://github.com/savastaa/Portfolio/blob/main/Own%202.jpg?raw=true" width="35%" height="35%" />
+<img src="https://github.com/savastaa/Portfolio/blob/main/Own%202.jpg?raw=true" width="40%" height="40%" />
 
 ***
 
