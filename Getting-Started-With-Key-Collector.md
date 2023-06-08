@@ -39,6 +39,10 @@ Slide your finger across the screen to view different search filters. Type your 
 
 ## How to add issues to your collection
 
+### Prerequisites
+
+To be able to add issues to your collection, you need to be logged into your Key Collector account.
+
 ### Steps
 
 ***
