@@ -39,7 +39,7 @@ Slide your finger across the screen to view different search filters. Type your 
 
 ## How to add issues to your collection
 
-
+### Steps
 
 ***
 
