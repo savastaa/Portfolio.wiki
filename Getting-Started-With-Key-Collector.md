@@ -44,6 +44,7 @@ To be able to add issues to your collection, you need to be logged into your Key
 ### Steps
 
 1. Search for the issue you want to add to your collection (You can use [How to search for comics?](https://github.com/savastaa/Portfolio/wiki/Getting-Started-With-Key-Collector#How-to-search-for-comics) for reference)
+2. Tap 
 
 ***
 
