@@ -61,6 +61,4 @@ To be able to add issues to your collection, you need to be logged into your Key
 
 ## How to search issues via eBay
 
-
-
 ***
