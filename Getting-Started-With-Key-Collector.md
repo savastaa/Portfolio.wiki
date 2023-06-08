@@ -25,11 +25,11 @@ Key Collector Comics is a database focused on key issues of importance like firs
 2. Go to the search field
 <img src="https://github.com/savastaa/Portfolio/blob/main/How%20to%20search.jpg?raw=true" width="50%" height="50%" />
 
-3. Write the name of the comic series (default search filter) and press enter on your device's keyboard. 
+3. Write the name of the comic series (default search filter) and tap enter on your device's keyboard. 
 
 If the series is available in Key Collector, it will show up on the screen.
 
-Slide your finger across the screen to view different search filters. Type your search in the field and press enter on your keyboard's device to see the results.
+Slide your finger across the screen to view different search filters. Type your search in the field and tap enter on your keyboard's device to see the results.
 
 <img src="https://github.com/savastaa/Portfolio/blob/main/How%20to%20search%20filter.jpg?raw=true" width="50%" height="50%" />
 
