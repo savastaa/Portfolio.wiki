@@ -90,7 +90,7 @@ Then tap Wanted Issues
 
 ## Summary
 
-Thanks to Key Collector, you can BLANK on your iPhone or Android phone. SOMETHING ELSE. 
+Thanks to Key Collector, you can keep track of your key issues on your iPhone or Android phone. You can also . 
 
 **Need help with something?**
 
