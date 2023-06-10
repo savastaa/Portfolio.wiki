@@ -74,8 +74,8 @@ To see your Wanted Issues tap the Collection icon on the bottom footer.
 <img src="https://github.com/savastaa/Portfolio/blob/main/want%202.jpg?raw=true" width="40%" height="40%" /> 
 
 Then tap Wanted Issues
-<img src="
-https://github.com/savastaa/Portfolio/blob/main/want%203.jpg?raw=true" width="40%" height="40%" /> 
+
+<img src="https://github.com/savastaa/Portfolio/blob/main/want%203.jpg?raw=true" width="40%" height="40%" /> 
 
 
 ***
