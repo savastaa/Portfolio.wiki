@@ -58,7 +58,7 @@ To be able to listen to shows, you need to be logged into your Taper's Section a
 
 3. After an artist is selected shows can be viewed by year or by all from most recent to oldest.
 
-<img src="https://github.com/savastaa/Portfolio/blob/main/year.png?raw=true" width="40%" height="40%" />
+<img src="https://raw.githubusercontent.com/savastaa/Portfolio/6263b1646831ad2d7fcc371fee1e32d3392e7ce9/year.jpg" width="40%" height="40%" />
 
 4. The next page lists the Artist's name as well as all shows for the selected period. Some shows have multiple recording sources. Tap on the show you want to listen to. You can slide your finger vertically to scroll.
 
