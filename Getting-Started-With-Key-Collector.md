@@ -88,8 +88,7 @@ To be able to mark issues as sold you need to be logged into your Key Collector 
 
 ### Steps
 
-1. Search for the issue you want to add to your Wanted Issues (You can use [How to add issues to your collection
-?](https://github.com/savastaa/Portfolio/wiki/Getting-Started-With-Key-Collector#How-to-search-for-comics) for reference)
+1. Search for the issue you want to add to your Wanted Issues (You can use [How to add issues to your collection?](https://github.com/savastaa/Portfolio/wiki/Getting-Started-With-Key-Collector#How-to-add-issues-to-your-collection) for reference)
 
 2. 
 
