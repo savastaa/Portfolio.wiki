@@ -54,16 +54,9 @@ To be able to listen to shows, you need to be logged into your Taper's Section a
 
 1. Open the Taper's Section client.
 
-2. Search for the artist you want to add to listen to (You can use [How to search for comics?](https://github.com/savastaa/Portfolio/wiki/Getting-Started-With-Key-Collector#How-to-search-for-comics) for reference)
+2. Search for the artist you want to add to listen to (You can use [How to browse artists?](https://github.com/savastaa/Portfolio/wiki/Getting-Started-With-Taper's-Section#How-to-browse-artists) for reference)
 
-2. Tap on the footer of the main menu, where it says "Browse" 
-<img src="https://github.com/savastaa/Portfolio/blob/main/Screen%20Shot%202023-04-02%20at%2011.49.25%20AM.png?raw=true" width="50%" height="50%" />
-
-3. Tap on a beginning number or letter to see all artists that begin with that number or letter.
-
-<img src="https://github.com/savastaa/Portfolio/blob/main/Screen%20Shot%202023-04-02%20at%2012.03.53%20PM.png?raw=true" width="35%" height="35%" />
-
-4. After an artist is selected shows can be viewed by year or by all from most recent to oldest.
+3. After an artist is selected shows can be viewed by year or by all from most recent to oldest.
 
 <img src="https://github.com/savastaa/Portfolio/blob/main/Screen%20Shot%202023-04-07%20at%202.57.39%20PM.png?raw=true" width="35%" height="35%" />
 
