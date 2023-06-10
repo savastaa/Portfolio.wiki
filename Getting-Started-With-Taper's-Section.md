@@ -119,7 +119,7 @@ The concert is now in your favorites.
 
 Tap on the footer of the main menu, where it says "Shows" and you will be brought to a list of your favorite concerts.
 
-<img src="" width="35%" height="35%" />
+<img src="https://github.com/savastaa/Portfolio/blob/main/browse%20shows.jpg?raw=true" width="50%" height="50%" />
 
 ***
 
