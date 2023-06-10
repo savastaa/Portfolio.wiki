@@ -64,12 +64,11 @@ To be able to listen to shows, you need to be logged into your Taper's Section a
 
 <img src="https://github.com/savastaa/Portfolio/blob/main/shows.jpg?raw=true" width="35%" height="35%" />
 
-6. The next page lists the setlist of the selected show. Select the first song will queue up the entire show. Users can also select a specific song. 
+6. The next page lists the setlist of the selected show. Selecting the first song will queue up the entire show. Users can also select a specific song. 
 
 <img src="https://raw.githubusercontent.com/savastaa/Portfolio/6263b1646831ad2d7fcc371fee1e32d3392e7ce9/setlist.jpg" width="35%" height="35%" />
 
 ***
-
 
 ## How to favorite artists
 
