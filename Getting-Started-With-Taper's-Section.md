@@ -48,15 +48,18 @@ To be able to browse artists, you need to be logged into your Taper's Section ac
 
 ### Prerequisites
 
-To be able to listen to shows, you need to be logged into your Taper's Section account. Please note: Settings are automatically set to stream music off Wifi only. In order to stream music using cellular data this option must be turned off. 
+To be able to listen to shows, you need to be logged into your Taper's Section account.
 
 ### Steps
 
 1. Open the Taper's Section client.
-2. Click on the footer of the main menu, where it says "Browse" 
+
+2. Search for the artist you want to add to listen to (You can use [How to search for comics?](https://github.com/savastaa/Portfolio/wiki/Getting-Started-With-Key-Collector#How-to-search-for-comics) for reference)
+
+2. Tap on the footer of the main menu, where it says "Browse" 
 <img src="https://github.com/savastaa/Portfolio/blob/main/Screen%20Shot%202023-04-02%20at%2011.49.25%20AM.png?raw=true" width="50%" height="50%" />
 
-3. Click on a beginning number or letter to see all artists that begin with that number or letter.
+3. Tap on a beginning number or letter to see all artists that begin with that number or letter.
 
 <img src="https://github.com/savastaa/Portfolio/blob/main/Screen%20Shot%202023-04-02%20at%2012.03.53%20PM.png?raw=true" width="35%" height="35%" />
 
