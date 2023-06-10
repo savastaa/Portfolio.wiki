@@ -64,7 +64,7 @@ To be able to listen to concerts, you need to be logged into your Taper's Sectio
 
 <img src="https://github.com/savastaa/Portfolio/blob/main/shows.jpg?raw=true" width="35%" height="35%" />
 
-6. The next page lists the setlist of the selected show. Selecting the first song will queue up the entire show. Users can also select a specific song. 
+6. The next page lists the setlist of the selected concert. Selecting the first song will queue up the entire concert. Users can also select a specific song. 
 
 <img src="https://raw.githubusercontent.com/savastaa/Portfolio/6263b1646831ad2d7fcc371fee1e32d3392e7ce9/setlist.jpg" width="35%" height="35%" />
 
@@ -84,17 +84,17 @@ To be able to favorite artists, you need to be logged into your Taper's Section 
 
 2. Search for the artist you want to favorite (You can use [How to browse artists?](https://github.com/savastaa/Portfolio/wiki/Getting-Started-With-Taper's-Section#How-to-browse-artists) for reference)
 
-3. After an artist is selected shows can be viewed by year or by all from most recent to oldest. Either option brings you to page where an artist can be selected as a favorite.
+3. After an artist is selected concerts can be viewed by year or by all from most recent to oldest. Either option brings you to page where an artist can be selected as a favorite.
 
 <img src="https://github.com/savastaa/Portfolio/blob/main/year.jpg?raw=true" width="35%" height="35%" />
 
-4. The next page lists the Artist's name as well as all shows for the selected period. Beneath the artist's name tap the heart next to the "Band" icon. The heart will change color to red once selected. 
+4. The next page lists the Artist's name as well as all concerts for the selected period. Beneath the artist's name tap the heart next to the "Band" icon. The heart will change color to red once selected. 
 
 <img src="https://github.com/savastaa/Portfolio/raw/main/shows.jpg?raw=true" width="35%" height="35%" />
 
-The artist and/or show is now in your favorites. 
+The artist is now in your favorites. 
 
-Click on the footer of the main menu, where it says "Bands" and you will be brought to a list of your favorite artists.
+Tap on the footer of the main menu, where it says "Bands" and you will be brought to a list of your favorite artists.
 
 <img src="https://github.com/savastaa/Portfolio/blob/main/band%20browse.jpg?raw=true" width="35%" height="35%" />
 
@@ -104,31 +104,31 @@ Click on the footer of the main menu, where it says "Bands" and you will be brou
 
 ***
 
-## How to download shows for offline listening
+## How to download concerts for offline listening
 
 ### Prerequisites
 
-To be able to download shows for offline listening, you need to be logged into your Taper's Section account. You must also be connected to a WiFi or cellular network. 
+To be able to download concerts for offline listening, you need to be logged into your Taper's Section account. You must also be connected to a WiFi or cellular network. 
 
 ### Steps
 
 1. Open the Taper's Section client.
-2. Click on the footer of the main menu, where it says "Browse" 
+2. Tap on the footer of the main menu, where it says "Browse" 
 <img src="https://github.com/savastaa/Portfolio/blob/main/Screen%20Shot%202023-04-02%20at%2011.49.25%20AM.png?raw=true" width="50%" height="50%" />
 
-3. Click on a beginning number or letter to see all artists that begin with that number or letter.
+3. Tap on a beginning number or letter to see all artists that begin with that number or letter.
 
 <img src="https://github.com/savastaa/Portfolio/blob/main/Screen%20Shot%202023-04-02%20at%2012.03.53%20PM.png?raw=true" width="35%" height="35%" />
 
-4. After an artist is selected shows can be viewed by year or by all from most recent to oldest.
+4. After an artist is selected concerts can be viewed by year or by all from most recent to oldest.
 
 <img src="https://github.com/savastaa/Portfolio/blob/main/Screen%20Shot%202023-04-07%20at%202.57.39%20PM.png?raw=true" width="35%" height="35%" />
 
-5. The next page lists the Artist's name as well as all shows for the selected period. Some shows have multiple recording sources. Click on the show you want to download. 
+5. The next page lists the Artist's name as well as all concerts for the selected period. Some concertshave multiple recording sources. Tap on the concert you want to download. 
 
 <img src="https://github.com/savastaa/Portfolio/blob/main/Screen%20Shot%202023-04-07%20at%202.57.27%20PM.png?raw=true" width="35%" height="35%" />
 
-6. The next page lists the setlist of the selected show. At the top of the screen beneath the show's recording source tap the cloud with a down facing arrow. 
+6. The next page lists the setlist of the selected concert. At the top of the screen beneath the concert's recording source tap the cloud with a down facing arrow. 
 
 <img src="https://github.com/savastaa/Portfolio/blob/main/Screen%20Shot%202023-04-18%20at%204.30.50%20PM.png?raw=true" width="35%" height="35%" />
 
