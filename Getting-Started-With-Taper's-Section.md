@@ -110,7 +110,7 @@ To be able to favorite concerts, you need to be logged into your Taper's Section
 
 1. Open the Taper's Section client.
 
-2. Search for the concert you want to favorite (You can use [## How to listen to concerts?](https://github.com/savastaa/Portfolio/wiki/Getting-Started-With-Taper's-Section#How-to-listen-to-concerts) for reference)
+2. Search for the concert you want to favorite (You can use [How to listen to concerts?](https://github.com/savastaa/Portfolio/wiki/Getting-Started-With-Taper's-Section#How-to-listen-to-concerts) for reference)
 
 3. 
 
