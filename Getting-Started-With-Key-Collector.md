@@ -84,7 +84,9 @@ Then tap Wanted Issues
 
 ### Prerequisites
 
-To be able to mark issues as sold you need to be logged into your Key Collector account. You must also Own the issue in your Collection. (You can use [How to add issues to your collection?](https://github.com/savastaa/Portfolio/wiki/Getting-Started-With-Key-Collector#How-to-add-issues-to-your-collection) for reference)
+To be able to mark issues as sold you need to be logged into your Key Collector account. 
+
+You must also Own the issue in your Collection. (You can use [How to add issues to your collection?](https://github.com/savastaa/Portfolio/wiki/Getting-Started-With-Key-Collector#How-to-add-issues-to-your-collection) for reference)
 
 ### Steps
 
@@ -96,7 +98,7 @@ To be able to mark issues as sold you need to be logged into your Key Collector 
 
 <img src="https://github.com/savastaa/Portfolio/blob/main/sold%201.jpg?raw=true" width="40%" height="40%" /> 
 
-3.Tap the blue pen and paper 
+3.Tap the blue pen and paper beneath the issue you wish to mark as sold. 
 
 <img src="https://github.com/savastaa/Portfolio/blob/main/sold%202.jpg?raw=true" width="40%" height="40%" /> 
 
