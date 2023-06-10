@@ -47,7 +47,9 @@ To be able to add issues to your collection, you need to be logged into your Key
 2. Tap Own to select grade
 <img src="https://github.com/savastaa/Portfolio/blob/main/Own%20Issue.jpg?raw=true" width="50%" height="50%" />
 
-3. Tap the grading that best describes your issue. You can also select Detailed Grading (Not covered in this guide)
+3. Tap the grading that best describes your issue. You can tap the cricled "i" to the right of each grade to learn more.
+
+Select Detailed Grading (Not covered in this guide) to answer a series of questions regarding your issue in order to determinea more accurate grading. 
 <img src="https://github.com/savastaa/Portfolio/blob/main/Own%20Issue%202.jpg?raw=true" width="40%" height="40%" />
 
 The issue is now part of your collection. 
