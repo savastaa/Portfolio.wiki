@@ -113,32 +113,34 @@ To be able to download concerts for offline listening, you need to be logged int
 ### Steps
 
 1. Open the Taper's Section client.
+
 2. Tap on the footer of the main menu, where it says "Browse" 
-<img src="https://github.com/savastaa/Portfolio/blob/main/Screen%20Shot%202023-04-02%20at%2011.49.25%20AM.png?raw=true" width="50%" height="50%" />
+
+<img src="" width="50%" height="50%" />
 
 3. Tap on a beginning number or letter to see all artists that begin with that number or letter.
 
-<img src="https://github.com/savastaa/Portfolio/blob/main/Screen%20Shot%202023-04-02%20at%2012.03.53%20PM.png?raw=true" width="35%" height="35%" />
+<img src="" width="35%" height="35%" />
 
 4. After an artist is selected concerts can be viewed by year or by all from most recent to oldest.
 
-<img src="https://github.com/savastaa/Portfolio/blob/main/Screen%20Shot%202023-04-07%20at%202.57.39%20PM.png?raw=true" width="35%" height="35%" />
+<img src="" width="35%" height="35%" />
 
 5. The next page lists the Artist's name as well as all concerts for the selected period. Some concertshave multiple recording sources. Tap on the concert you want to download. 
 
-<img src="https://github.com/savastaa/Portfolio/blob/main/Screen%20Shot%202023-04-07%20at%202.57.27%20PM.png?raw=true" width="35%" height="35%" />
+<img src="" width="35%" height="35%" />
 
 6. The next page lists the setlist of the selected concert. At the top of the screen beneath the concert's recording source tap the cloud with a down facing arrow. 
 
-<img src="https://github.com/savastaa/Portfolio/blob/main/Screen%20Shot%202023-04-18%20at%204.30.50%20PM.png?raw=true" width="35%" height="35%" />
+<img src="" width="35%" height="35%" />
 
 7. A new window will pop up asking to confirm download. It will also let you know how you're connected to the platform (WiFi or cellular data. Tap 'Yes' to download concert. 
 
-<img src="https://github.com/savastaa/Portfolio/blob/main/Screen%20Shot%202023-04-18%20at%205.44.18%20PM.png?raw=true" width="35%" height="35%" />
+<img src="" width="35%" height="35%" />
 
 8. To access your downloaded concert, go to the 'Home' menu and tap the 'Offline Shows' tab to view downloaded concerts.
 
-<img src="https://github.com/savastaa/Portfolio/blob/main/Screen%20Shot%202023-04-18%20at%205.51.17%20PM.png?raw=true" width="35%" height="35%" />
+<img src="" width="35%" height="35%" />
 
 ***
 
