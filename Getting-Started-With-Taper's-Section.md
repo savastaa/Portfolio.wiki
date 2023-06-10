@@ -3,23 +3,23 @@
 In this topic you will learn how to get started with Taper's Section. Here are the features this guide is going to cover:
 
 1. [What is Taper's Section?](#what-is-tapers-section-and-what-is-it-used-for)
-2. [How to browse bands?](#How-to-browse-bands)
+2. [How to browse artists?](#How-to-browse-artists)
 3. [How to listen to shows?](#How-to-listen-to-shows)
-4. [How to favorite bands?](#How-to-favorite-bands)
+4. [How to favorite artists?](#How-to-favorite-artists)
 5. [How to favorite shows?](#How-to-favorite-shows)
 6. [How to download shows for offline listening?](#How-to-download-shows-for-offline-listening)
 
 ## What is Taper's Section and what is it used for?
 
-Taper's Section is a mobile application that leverages the power of the Etree Internet Archive to provide access to crowd-sourced recordings of shows from many of your favorite bands. It allows its users to:
+Taper's Section is a mobile application that leverages the power of the Etree Internet Archive to provide access to crowd-sourced recordings of shows from many of your favorite artists. It allows its users to:
 
 * stream and download concerts for offline listening
 * save their favorite artists and shows for easy access
 * create playlists
 
-## How to browse bands
+## How to browse artists
 
-As a Taper's Section user, you can browse concerts by band. This allows you to:
+As a Taper's Section user, you can browse concerts by artist. This allows you to:
 
 * see which artists are on the platform,
 * narrow down results by first number or letter of artist,
@@ -29,7 +29,7 @@ and many more options.
 
 ### Prerequisites
 
-To be able to browse bands, you need to be logged into your Taper's Section account.
+To be able to browse artists, you need to be logged into your Taper's Section account.
 
 ### Steps
 
@@ -77,7 +77,7 @@ To be able to listen to shows, you need to be logged into your Taper's Section a
 ***
 
 
-## How to favorite bands
+## How to favorite artists
 
 Saving your favorite artists allows you to access them from a special menu.
 
@@ -96,7 +96,7 @@ To be able to favorite artists, you need to be logged into your Taper's Section 
 
 <img src="https://github.com/savastaa/Portfolio/blob/main/Screen%20Shot%202023-04-02%20at%2012.03.53%20PM.png?raw=true" width="35%" height="35%" />
 
-4. After an artist is selected shows can be viewed by year or by all from most recent to oldest. Either option brings you to page where an artist can be favorited.
+4. After an artist is selected shows can be viewed by year or by all from most recent to oldest. Either option brings you to page where an artist can be selected as a favorite.
 
 <img src="https://github.com/savastaa/Portfolio/blob/main/Screen%20Shot%202023-04-07%20at%202.57.39%20PM.png?raw=true" width="35%" height="35%" />
 
