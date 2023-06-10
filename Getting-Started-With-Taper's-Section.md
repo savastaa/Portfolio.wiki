@@ -40,7 +40,7 @@ To be able to browse artists, you need to be logged into your Taper's Section ac
 
 3. Tap a number or letter to see all artists that begin with that number or letter. Slide your finger vertically across the screen to scroll. 
 
-<img src="https://github.com/savastaa/Portfolio/blob/main/artists%202.png?raw=true" width="35%" height="35%" />
+<img src="https://github.com/savastaa/Portfolio/blob/main/artists%202.png?raw=true" width="45%" height="45%" />
 
 ***
 
