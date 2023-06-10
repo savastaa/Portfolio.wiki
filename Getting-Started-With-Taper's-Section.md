@@ -4,17 +4,17 @@ In this topic you will learn how to get started with Taper's Section. Here are t
 
 1. [What is Taper's Section?](#what-is-tapers-section-and-what-is-it-used-for)
 2. [How to browse artists?](#How-to-browse-artists)
-3. [How to listen to shows?](#How-to-listen-to-shows)
+3. [How to listen to concerts?](#How-to-listen-to-concerts)
 4. [How to favorite artists?](#How-to-favorite-artists)
 5. [How to favorite concerts?](#How-to-favorite-concerts)
-6. [How to download shows for offline listening?](#How-to-download-shows-for-offline-listening)
+6. [How to download concerts for offline listening?](#How-to-download-concerts-for-offline-listening)
 
 ## What is Taper's Section and what is it used for?
 
-Taper's Section is a mobile application that leverages the power of the Etree Internet Archive to provide access to crowd-sourced recordings of shows from many of your favorite artists. It allows its users to:
+Taper's Section is a mobile application that leverages the power of the Etree Internet Archive to provide access to crowd-sourced recordings of concerts from many of your favorite artists. It allows its users to:
 
 * stream and download concerts for offline listening
-* save their favorite artists and shows for easy access
+* save their favorite artists and concerts for easy access
 * create playlists
 
 ## How to browse artists
@@ -44,11 +44,11 @@ To be able to browse artists, you need to be logged into your Taper's Section ac
 
 ***
 
-## How to listen to shows
+## How to listen to concerts
 
 ### Prerequisites
 
-To be able to listen to shows, you need to be logged into your Taper's Section account.
+To be able to listen to concerts, you need to be logged into your Taper's Section account.
 
 ### Steps
 
@@ -56,11 +56,11 @@ To be able to listen to shows, you need to be logged into your Taper's Section a
 
 2. Search for the artist you want to listen to (You can use [How to browse artists?](https://github.com/savastaa/Portfolio/wiki/Getting-Started-With-Taper's-Section#How-to-browse-artists) for reference)
 
-3. After an artist is selected shows can be viewed by year or by all from most recent to oldest.
+3. After an artist is selected concerts can be viewed by year or by all from most recent to oldest.
 
 <img src="https://raw.githubusercontent.com/savastaa/Portfolio/6263b1646831ad2d7fcc371fee1e32d3392e7ce9/year.jpg" width="40%" height="40%" />
 
-4. The next page lists the Artist's name as well as all shows for the selected period. Some shows have multiple recording sources. Tap on the show you want to listen to. You can slide your finger vertically to scroll.
+4. The next page lists the Artist's name as well as all concerts for the selected period. Some concerts have multiple recording sources. Tap on the concert you want to listen to. You can slide your finger vertically to scroll.
 
 <img src="https://github.com/savastaa/Portfolio/blob/main/shows.jpg?raw=true" width="35%" height="35%" />
 
@@ -132,11 +132,11 @@ To be able to download shows for offline listening, you need to be logged into y
 
 <img src="https://github.com/savastaa/Portfolio/blob/main/Screen%20Shot%202023-04-18%20at%204.30.50%20PM.png?raw=true" width="35%" height="35%" />
 
-7. A new window will pop up asking to confirm download. It will also let you know how you're connected to the platform (WiFi or cellular data. Tap 'Yes' to download show. 
+7. A new window will pop up asking to confirm download. It will also let you know how you're connected to the platform (WiFi or cellular data. Tap 'Yes' to download concert. 
 
 <img src="https://github.com/savastaa/Portfolio/blob/main/Screen%20Shot%202023-04-18%20at%205.44.18%20PM.png?raw=true" width="35%" height="35%" />
 
-8. To access your downloaded show , go to the 'Home' menu and tap the 'Offline Shows' tab to view downloaded shows.
+8. To access your downloaded concert, go to the 'Home' menu and tap the 'Offline Shows' tab to view downloaded concerts.
 
 <img src="https://github.com/savastaa/Portfolio/blob/main/Screen%20Shot%202023-04-18%20at%205.51.17%20PM.png?raw=true" width="35%" height="35%" />
 
@@ -144,7 +144,7 @@ To be able to download shows for offline listening, you need to be logged into y
 
 ## Summary
 
-Thanks to Taper's Section, you can enjoy a live concert experience on your iPhone or Android phone. New shows are regularly added. 
+Thanks to Taper's Section, you can enjoy a live concert experience on your iPhone or Android phone. New concerts are regularly added. 
 
 **Need help with something?**
 
