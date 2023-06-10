@@ -113,7 +113,7 @@ To be able to favorite concerts, you need to be logged into your Taper's Section
 2. Search for the concert you want to favorite (You can use [How to listen to concerts?](https://github.com/savastaa/Portfolio/wiki/Getting-Started-With-Taper's-Section#How-to-listen-to-concerts) for reference)
 
 3. Tap "Show" 
-<img src="https://github.com/savastaa/Portfolio/blob/main/fave%20show.jpg?raw=true" width="35%" height="35%" />
+<img src="https://github.com/savastaa/Portfolio/blob/main/fave%20show.jpg?raw=true" width="45%" height="45%" />
 
 The concert is now in your favorites.
 
