@@ -63,11 +63,20 @@ To be able to save wanted issues, you need to be logged into your Key Collector 
 ### Steps
 
 1. Search for the issue you want to add to your Wanted Issues (You can use [How to search for comics?](https://github.com/savastaa/Portfolio/wiki/Getting-Started-With-Key-Collector#How-to-search-for-comics) for reference)
-2. Tap the empty heart where it says Want
+2. Tap Want
+<img src="https://github.com/savastaa/Portfolio/blob/main/want%201.jpg?raw=true" width="40%" height="40%" />
+
 
 The issue is now part of your Wanted Issues. 
 
-To see your Wanted Issues tap the Collection icon on the bottom footer. 
+To see your Wanted Issues tap the Collection icon on the bottom footer.
+
+<img src="https://github.com/savastaa/Portfolio/blob/main/want%202.jpg?raw=true" width="40%" height="40%" /> 
+
+Then tap Wanted Issues
+<img src="
+https://github.com/savastaa/Portfolio/blob/main/want%203.jpg?raw=true" width="40%" height="40%" /> 
+
 
 ***
 
