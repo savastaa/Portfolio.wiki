@@ -90,13 +90,13 @@ To be able to favorite artists, you need to be logged into your Taper's Section 
 
 4. The next page lists the Artist's name as well as all shows for the selected period. Beneath the artist's name tap the heart next to the "Band" icon. The heart will change color to red once selected. 
 
-<img src="https://github.com/savastaa/Portfolio/blob/main/band%20browse.jpg?raw=true" width="35%" height="35%" />
+<img src="" width="35%" height="35%" />
 
 The artist is now in your favorites. 
 
 Click on the footer of the main menu, where it says "Bands" and you will be brought to a list of your favorite artists.
 
-<img src="https://github.com/savastaa/Portfolio/blob/main/Screen%20Shot%202023-04-07%20at%203.21.53%20PM.png?raw=true" width="35%" height="35%" />
+<img src="https://github.com/savastaa/Portfolio/blob/main/band%20browse.jpg?raw=true" width="35%" height="35%" />
 
 ***
 
