@@ -62,11 +62,11 @@ To be able to listen to shows, you need to be logged into your Taper's Section a
 
 4. The next page lists the Artist's name as well as all shows for the selected period. Some shows have multiple recording sources. Tap on the show you want to listen to. You can slide your finger vertically to scroll.
 
-<img src="https://github.com/savastaa/Portfolio/blob/main/selected%20year.png?raw=true" width="35%" height="35%" />
+<img src="https://github.com/savastaa/Portfolio/blob/main/shows.jpg?raw=true" width="35%" height="35%" />
 
 6. The next page lists the setlist of the selected show. Select the first song will queue up the entire show. Users can also select a specific song. 
 
-<img src="https://github.com/savastaa/Portfolio/blob/main/Screen%20Shot%202023-04-18%20at%204.30.50%20PM.png?raw=true" width="35%" height="35%" />
+<img src="https://raw.githubusercontent.com/savastaa/Portfolio/6263b1646831ad2d7fcc371fee1e32d3392e7ce9/setlist.jpg" width="35%" height="35%" />
 
 ***
 
