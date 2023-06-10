@@ -115,9 +115,11 @@ To be able to favorite concerts, you need to be logged into your Taper's Section
 3. Tap "Show" 
 <img src="https://github.com/savastaa/Portfolio/blob/main/fave%20show.jpg?raw=true" width="35%" height="35%" />
 
-The concert is now in your favorites. 
+The concert is now in your favorites.
 
+Tap on the footer of the main menu, where it says "Shows" and you will be brought to a list of your favorite concerts.
 
+<img src="" width="35%" height="35%" />
 
 ***
 
