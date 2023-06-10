@@ -106,6 +106,8 @@ You must also Own the issue in your Collection. (You can use [How to add issues 
 
 <img src="https://github.com/savastaa/Portfolio/blob/main/sold%203.jpg?raw=true" width="40%" height="40%" /> 
 
+The issue is now marked as sold. 
+
 ***
 
 ## How to search issues via eBay
