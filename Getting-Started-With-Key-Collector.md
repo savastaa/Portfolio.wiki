@@ -27,7 +27,7 @@ Key Collector Comics is a database focused on key issues of importance like firs
 
 3. Write the name of the comic series (default search filter) and tap enter on your device's keyboard. 
 
-If the series is available in Key Collector, it will show up on the screen.
+If the series is available in Key Collector, it will show up on the screen. Tap your finger on a series to see which issues are on Key Collector.
 
 Slide your finger across the search menu to search by different filters.
 
