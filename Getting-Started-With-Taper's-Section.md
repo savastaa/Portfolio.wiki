@@ -34,7 +34,7 @@ To be able to browse artists, you need to be logged into your Taper's Section ac
 ### Steps
 
 1. Open the Taper's Section client.
-2. Press on the footer of the main menu, where it says "Browse" 
+2. Tap on the footer of the main menu, where it says "Browse" 
 <img src="https://github.com/savastaa/Portfolio/blob/main/artists%201.png?raw=true" width="50%" height="50%" />
 
 3. Tap a number or letter to see all artists that begin with that number or letter. Slide your finger vertically across the screen to scroll. 
@@ -100,7 +100,7 @@ To be able to favorite artists, you need to be logged into your Taper's Section 
 
 <img src="https://github.com/savastaa/Portfolio/blob/main/Screen%20Shot%202023-04-07%20at%202.57.39%20PM.png?raw=true" width="35%" height="35%" />
 
-5. The next page lists the Artist's name as well as all shows for the selected period. Beneath the artist's name press the heart next to the "Band" icon. The heart will change color to red once selected. 
+5. The next page lists the Artist's name as well as all shows for the selected period. Beneath the artist's name tap the heart next to the "Band" icon. The heart will change color to red once selected. 
 
 <img src="https://github.com/savastaa/Portfolio/blob/main/Screen%20Shot%202023-04-07%20at%202.57.27%20PM.png?raw=true" width="35%" height="35%" />
 
@@ -138,7 +138,7 @@ To be able to favorite shows, you need to be logged into your Taper's Section ac
 
 <img src="https://github.com/savastaa/Portfolio/blob/main/Screen%20Shot%202023-04-07%20at%202.57.27%20PM.png?raw=true" width="35%" height="35%" />
 
-6. The next page lists the setlist of the selected show. At the top of the screen beneath the show's recording source press the heart next to the "Show" icon. The heart will change color to red once selected. 
+6. The next page lists the setlist of the selected show. At the top of the screen beneath the show's recording source tap the heart next to the "Show" icon. The heart will change color to red once selected. 
 
 <img src="https://github.com/savastaa/Portfolio/blob/main/Screen%20Shot%202023-04-18%20at%204.30.50%20PM.png?raw=true" width="35%" height="35%" />
 
@@ -174,15 +174,15 @@ To be able to download shows for offline listening, you need to be logged into y
 
 <img src="https://github.com/savastaa/Portfolio/blob/main/Screen%20Shot%202023-04-07%20at%202.57.27%20PM.png?raw=true" width="35%" height="35%" />
 
-6. The next page lists the setlist of the selected show. At the top of the screen beneath the show's recording source press the cloud with a down facing arrow. 
+6. The next page lists the setlist of the selected show. At the top of the screen beneath the show's recording source tap the cloud with a down facing arrow. 
 
 <img src="https://github.com/savastaa/Portfolio/blob/main/Screen%20Shot%202023-04-18%20at%204.30.50%20PM.png?raw=true" width="35%" height="35%" />
 
-7. A new window will pop up asking to confirm download. It will also let you know how you're connected to the platform (WiFi or cellular data. Press 'Yes' to download show. 
+7. A new window will pop up asking to confirm download. It will also let you know how you're connected to the platform (WiFi or cellular data. Tap 'Yes' to download show. 
 
 <img src="https://github.com/savastaa/Portfolio/blob/main/Screen%20Shot%202023-04-18%20at%205.44.18%20PM.png?raw=true" width="35%" height="35%" />
 
-8. To access your downloaded show , go to the 'Home' menu and press the 'Offline Shows' tab to view downloaded shows.
+8. To access your downloaded show , go to the 'Home' menu and tap the 'Offline Shows' tab to view downloaded shows.
 
 <img src="https://github.com/savastaa/Portfolio/blob/main/Screen%20Shot%202023-04-18%20at%205.51.17%20PM.png?raw=true" width="35%" height="35%" />
 
