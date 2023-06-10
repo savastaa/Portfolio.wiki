@@ -86,7 +86,7 @@ To be able to favorite artists, you need to be logged into your Taper's Section 
 
 3. After an artist is selected shows can be viewed by year or by all from most recent to oldest. Either option brings you to page where an artist can be selected as a favorite.
 
-<img src="" width="35%" height="35%" />
+<img src="https://github.com/savastaa/Portfolio/blob/main/year.jpg?raw=true" width="35%" height="35%" />
 
 4. The next page lists the Artist's name as well as all shows for the selected period. Beneath the artist's name tap the heart next to the "Band" icon. The heart will change color to red once selected. 
 
