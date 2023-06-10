@@ -54,7 +54,7 @@ To be able to listen to shows, you need to be logged into your Taper's Section a
 
 1. Open the Taper's Section client.
 
-2. Search for the artist you want to add to listen to (You can use [How to browse artists?](https://github.com/savastaa/Portfolio/wiki/Getting-Started-With-Taper's-Section#How-to-browse-artists) for reference)
+2. Search for the artist you want to listen to (You can use [How to browse artists?](https://github.com/savastaa/Portfolio/wiki/Getting-Started-With-Taper's-Section#How-to-browse-artists) for reference)
 
 3. After an artist is selected shows can be viewed by year or by all from most recent to oldest.
 
@@ -82,7 +82,7 @@ To be able to favorite artists, you need to be logged into your Taper's Section 
 
 1. Open the Taper's Section client.
 
-2. Search for the artist you want to add to listen to (You can use [How to browse artists?](https://github.com/savastaa/Portfolio/wiki/Getting-Started-With-Taper's-Section#How-to-browse-artists) for reference)
+2. Search for the artist you want to favorite (You can use [How to browse artists?](https://github.com/savastaa/Portfolio/wiki/Getting-Started-With-Taper's-Section#How-to-browse-artists) for reference)
 
 3. After an artist is selected shows can be viewed by year or by all from most recent to oldest. Either option brings you to page where an artist can be selected as a favorite.
 
@@ -100,7 +100,6 @@ Click on the footer of the main menu, where it says "Bands" and you will be brou
 
 ***
 
-
 ## How to favorite shows
 
 ### Prerequisites
@@ -110,6 +109,7 @@ To be able to favorite shows, you need to be logged into your Taper's Section ac
 ### Steps
 
 1. Open the Taper's Section client.
+
 2. Click on the footer of the main menu, where it says "Browse" 
 <img src="https://github.com/savastaa/Portfolio/blob/main/Screen%20Shot%202023-04-02%20at%2011.49.25%20AM.png?raw=true" width="50%" height="50%" />
 
