@@ -5,9 +5,8 @@ In this topic you will learn how to get started with Taper's Section. Here are t
 1. [What is Taper's Section?](#what-is-tapers-section-and-what-is-it-used-for)
 2. [How to browse artists?](#How-to-browse-artists)
 3. [How to listen to shows?](#How-to-listen-to-shows)
-4. [How to favorite artists?](#How-to-favorite-artists)
-5. [How to favorite shows?](#How-to-favorite-shows)
-6. [How to download shows for offline listening?](#How-to-download-shows-for-offline-listening)
+4. [How to favorite artists/shows?](#How-to-favorite-artists/shows)
+5. [How to download shows for offline listening?](#How-to-download-shows-for-offline-listening)
 
 ## What is Taper's Section and what is it used for?
 
@@ -70,7 +69,7 @@ To be able to listen to shows, you need to be logged into your Taper's Section a
 
 ***
 
-## How to favorite artists
+## How to favorite artists/shows
 
 Saving your favorite artists allows you to access them from a special menu.
 
@@ -97,41 +96,6 @@ The artist is now in your favorites.
 Click on the footer of the main menu, where it says "Bands" and you will be brought to a list of your favorite artists.
 
 <img src="https://github.com/savastaa/Portfolio/blob/main/band%20browse.jpg?raw=true" width="35%" height="35%" />
-
-***
-
-## How to favorite shows
-
-### Prerequisites
-
-To be able to favorite shows, you need to be logged into your Taper's Section account. 
-
-### Steps
-
-1. Open the Taper's Section client.
-
-2. Click on the footer of the main menu, where it says "Browse" 
-<img src="https://github.com/savastaa/Portfolio/blob/main/Screen%20Shot%202023-04-02%20at%2011.49.25%20AM.png?raw=true" width="50%" height="50%" />
-
-3. Click on a beginning number or letter to see all artists that begin with that number or letter.
-
-<img src="https://github.com/savastaa/Portfolio/blob/main/Screen%20Shot%202023-04-02%20at%2012.03.53%20PM.png?raw=true" width="35%" height="35%" />
-
-4. After an artist is selected shows can be viewed by year or by all from most recent to oldest. 
-
-<img src="https://github.com/savastaa/Portfolio/blob/main/Screen%20Shot%202023-04-07%20at%202.57.39%20PM.png?raw=true" width="35%" height="35%" />
-
-5. The next page lists the Artist's name as well as all shows for the selected period. Some shows have multiple recording sources. Click on the show you want to favorite. 
-
-<img src="https://github.com/savastaa/Portfolio/blob/main/Screen%20Shot%202023-04-07%20at%202.57.27%20PM.png?raw=true" width="35%" height="35%" />
-
-6. The next page lists the setlist of the selected show. At the top of the screen beneath the show's recording source tap the heart next to the "Show" icon. The heart will change color to red once selected. 
-
-<img src="https://github.com/savastaa/Portfolio/blob/main/Screen%20Shot%202023-04-18%20at%204.30.50%20PM.png?raw=true" width="35%" height="35%" />
-
-7. Click on the footer of the main menu, where it says "Shows" and you will be brought to a list of your favorite shows.
-
-<img src="https://github.com/savastaa/Portfolio/blob/main/Screen%20Shot%202023-04-18%20at%204.44.27%20PM.png?raw=true" width="35%" height="35%" />
 
 ***
 
