@@ -88,9 +88,17 @@ To be able to mark issues as sold you need to be logged into your Key Collector 
 
 ### Steps
 
-1. Search for the issue you want to add to your Wanted Issues 
+1. To access your Owned Issues tap Collection on the bottom footer.
+<img src="https://github.com/savastaa/Portfolio/blob/main/want%202.jpg?raw=true" width="40%" height="40%" /> 
 
-2. 
+2. Tap Owned Issues to
+<img src="https://github.com/savastaa/Portfolio/blob/main/sold%201.jpg?raw=true" width="40%" height="40%" /> 
+
+3.
+<img src="https://github.com/savastaa/Portfolio/blob/main/sold%202.jpg?raw=true" width="40%" height="40%" /> 
+
+4.
+<img src="https://github.com/savastaa/Portfolio/blob/main/sold%203.jpg?raw=true" width="40%" height="40%" /> 
 
 ***
 
