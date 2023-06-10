@@ -112,6 +112,12 @@ The issue is now marked as sold.
 
 ## How to search issues via eBay
 
+### Steps
+
+1. Search for the issue you want to search via eBay (You can use [How to search for comics?](https://github.com/savastaa/Portfolio/wiki/Getting-Started-With-Key-Collector#How-to-search-for-comics) for reference)
+2. 
+<img src="https://github.com/savastaa/Portfolio/blob/main/eBay%20sell.jpg?raw=true" width="40%" height="40%" /> 
+
 ***
 
 ## Summary
