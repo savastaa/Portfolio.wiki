@@ -90,7 +90,7 @@ Then tap Wanted Issues
 
 ## Summary
 
-Thanks to Key Collector, you can keep track of your key issues on your iPhone or Android phone. You can also . 
+Thanks to Key Collector, you can keep track of your key issues on your iPhone or Android phone. New issues are added regularly.
 
 **Need help with something?**
 
