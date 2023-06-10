@@ -102,6 +102,21 @@ Tap on the footer of the main menu, where it says "Bands" and you will be brough
 
 ## How to favorite concerts
 
+### Prerequisites
+
+To be able to favorite concerts, you need to be logged into your Taper's Section account. 
+
+### Steps
+
+1. Open the Taper's Section client.
+
+2. Search for the concert you want to favorite (You can use [## How to listen to concerts?](https://github.com/savastaa/Portfolio/wiki/Getting-Started-With-Taper's-Section#How-to-listen-to-concerts) for reference)
+
+3. 
+
+<img src="https://github.com/savastaa/Portfolio/blob/main/fave%20show.jpg?raw=true" width="35%" height="35%" />
+
+
 ***
 
 ## How to download concerts for offline listening
@@ -112,35 +127,7 @@ To be able to download concerts for offline listening, you need to be logged int
 
 ### Steps
 
-1. Open the Taper's Section client.
-
-2. Tap on the footer of the main menu, where it says "Browse" 
-
-<img src="" width="50%" height="50%" />
-
-3. Tap on a beginning number or letter to see all artists that begin with that number or letter.
-
-<img src="" width="35%" height="35%" />
-
-4. After an artist is selected concerts can be viewed by year or by all from most recent to oldest.
-
-<img src="" width="35%" height="35%" />
-
-5. The next page lists the Artist's name as well as all concerts for the selected period. Some concertshave multiple recording sources. Tap on the concert you want to download. 
-
-<img src="" width="35%" height="35%" />
-
-6. The next page lists the setlist of the selected concert. At the top of the screen beneath the concert's recording source tap the cloud with a down facing arrow. 
-
-<img src="" width="35%" height="35%" />
-
-7. A new window will pop up asking to confirm download. It will also let you know how you're connected to the platform (WiFi or cellular data. Tap 'Yes' to download concert. 
-
-<img src="" width="35%" height="35%" />
-
-8. To access your downloaded concert, go to the 'Home' menu and tap the 'Offline Shows' tab to view downloaded concerts.
-
-<img src="" width="35%" height="35%" />
+1.
 
 ***
 
