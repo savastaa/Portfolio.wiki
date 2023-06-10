@@ -135,15 +135,15 @@ To be able to download concerts for offline listening, you need to be logged int
 2. Go to the show you want to download (You can use [How to favorite concerts?](https://github.com/savastaa/Portfolio/wiki/Getting-Started-With-Taper's-Section#How-to-favorite-concerts) for reference)
 3. Tap on the cloud icon on the top footer
 
-<img src="" width="50%" height="50%" />
+<img src="https://raw.githubusercontent.com/savastaa/Portfolio/20b15ac02615e0d0e8453ee7d7d97dcd7dd09703/download.jpg" width="50%" height="50%" />
 
 4. Tap yes to start your download
 
-<img src="" width="50%" height="50%" />
+<img src="https://raw.githubusercontent.com/savastaa/Portfolio/20b15ac02615e0d0e8453ee7d7d97dcd7dd09703/confirm%20dl.jpg" width="50%" height="50%" />
 
 You can access your downloaded concerts by tapping on the home screen and then the "Offline Shows" tab.
 
-<img src="" width="50%" height="50%" />
+<img src="https://raw.githubusercontent.com/savastaa/Portfolio/154548c59d83cdddccf6a29e88ce4bf9546fb451/offline%20shows.jpg" width="50%" height="50%" />
 
 ***
 
