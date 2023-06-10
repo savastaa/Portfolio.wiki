@@ -143,6 +143,7 @@ To be able to download concerts for offline listening, you need to be logged int
 
 You can access your downloaded concerts by tapping on the home screen and then the "Offline Shows" tab.
 
+
 <img src="https://raw.githubusercontent.com/savastaa/Portfolio/154548c59d83cdddccf6a29e88ce4bf9546fb451/offline%20shows.jpg" width="50%" height="50%" />
 
 ***
