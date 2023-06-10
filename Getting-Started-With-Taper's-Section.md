@@ -35,16 +35,14 @@ To be able to browse artists, you need to be logged into your Taper's Section ac
 
 1. Open the Taper's Section client.
 2. Tap on the footer of the main menu, where it says "Browse" 
+
 <img src="https://github.com/savastaa/Portfolio/blob/main/artists%201.png?raw=true" width="50%" height="50%" />
 
 3. Tap a number or letter to see all artists that begin with that number or letter. Slide your finger vertically across the screen to scroll. 
 
-<img src="https://github.com/savastaa/Portfolio/blob/main/Screen%20Shot%202023-04-02%20at%2012.03.53%20PM.png?raw=true" width="35%" height="35%" />
-
-
+<img src="https://github.com/savastaa/Portfolio/blob/main/artists%202.png?raw=true" width="35%" height="35%" />
 
 ***
-
 
 ## How to listen to shows
 
