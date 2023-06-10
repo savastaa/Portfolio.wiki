@@ -91,13 +91,13 @@ To be able to mark issues as sold you need to be logged into your Key Collector 
 1. To access your Owned Issues tap Collection on the bottom footer.
 <img src="https://github.com/savastaa/Portfolio/blob/main/want%202.jpg?raw=true" width="40%" height="40%" /> 
 
-2. Tap Owned Issues to
+2. Tap Owned Issues
 <img src="https://github.com/savastaa/Portfolio/blob/main/sold%201.jpg?raw=true" width="40%" height="40%" /> 
 
-3.
+3.Tap the blue pen and paper 
 <img src="https://github.com/savastaa/Portfolio/blob/main/sold%202.jpg?raw=true" width="40%" height="40%" /> 
 
-4.
+4. Tap the empty box next to Sold Issue and tap Save in the upper right corner.  You can also enter Financial Information to keep track of spending and selling. 
 <img src="https://github.com/savastaa/Portfolio/blob/main/sold%203.jpg?raw=true" width="40%" height="40%" /> 
 
 ***
