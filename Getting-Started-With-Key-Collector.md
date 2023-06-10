@@ -80,7 +80,7 @@ Then tap Wanted Issues
 
 ***
 
-## How to mark issues as saved
+## How to mark issues as sold
 
 ***
 
