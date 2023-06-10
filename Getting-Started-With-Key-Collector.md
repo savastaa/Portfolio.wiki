@@ -115,8 +115,10 @@ The issue is now marked as sold.
 ### Steps
 
 1. Search for the issue you want to search via eBay (You can use [How to search for comics?](https://github.com/savastaa/Portfolio/wiki/Getting-Started-With-Key-Collector#How-to-search-for-comics) for reference)
-2. 
+2. Tap "eBay"
 <img src="https://github.com/savastaa/Portfolio/blob/main/eBay%20sell.jpg?raw=true" width="40%" height="40%" /> 
+
+You will leave the Key Collector app and redirect to an eBay search for the issue via the web or application (if installed). 
 
 ***
 
