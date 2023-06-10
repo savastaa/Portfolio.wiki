@@ -33,7 +33,7 @@ To be able to browse artists, you need to be logged into your Taper's Section ac
 
 ### Steps
 
-1. Open the Taper's Section client.
+1. Open the Taper's Section application.
 2. Tap on the footer of the main menu, where it says "Browse" 
 
 <img src="https://github.com/savastaa/Portfolio/blob/main/artists%201.png?raw=true" width="50%" height="50%" />
@@ -52,7 +52,7 @@ To be able to listen to concerts, you need to be logged into your Taper's Sectio
 
 ### Steps
 
-1. Open the Taper's Section client.
+1. Open the Taper's Section application.
 
 2. Search for the artist you want to listen to (You can use [How to browse artists?](https://github.com/savastaa/Portfolio/wiki/Getting-Started-With-Taper's-Section#How-to-browse-artists) for reference)
 
@@ -80,7 +80,7 @@ To be able to favorite artists, you need to be logged into your Taper's Section 
 
 ### Steps
 
-1. Open the Taper's Section client.
+1. Open the Taper's Section application.
 
 2. Search for the artist you want to favorite (You can use [How to browse artists?](https://github.com/savastaa/Portfolio/wiki/Getting-Started-With-Taper's-Section#How-to-browse-artists) for reference)
 
@@ -108,7 +108,7 @@ To be able to favorite concerts, you need to be logged into your Taper's Section
 
 ### Steps
 
-1. Open the Taper's Section client.
+1. Open the Taper's Section application.
 
 2. Search for the concert you want to favorite (You can use [How to listen to concerts?](https://github.com/savastaa/Portfolio/wiki/Getting-Started-With-Taper's-Section#How-to-listen-to-concerts) for reference)
 
@@ -131,7 +131,8 @@ To be able to download concerts for offline listening, you need to be logged int
 
 ### Steps
 
-1.
+1. Open the Taper's Section application. 
+2. Go to the show you want to download (You can use [How to favorite concerts?](https://github.com/savastaa/Portfolio/wiki/Getting-Started-With-Taper's-Section#How-to-listen-to-concerts) for reference)
 
 ***
 
