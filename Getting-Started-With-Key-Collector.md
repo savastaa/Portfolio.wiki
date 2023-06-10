@@ -82,6 +82,17 @@ Then tap Wanted Issues
 
 ## How to mark issues as sold
 
+### Prerequisites
+
+To be able to mark issues as sold you need to be logged into your Key Collector account.
+
+### Steps
+
+1. Search for the issue you want to add to your Wanted Issues (You can use [How to add issues to your collection
+?](https://github.com/savastaa/Portfolio/wiki/Getting-Started-With-Key-Collector#How-to-search-for-comics) for reference)
+
+2. 
+
 ***
 
 ## How to search issues via eBay
