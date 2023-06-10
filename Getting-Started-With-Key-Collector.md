@@ -49,14 +49,25 @@ To be able to add issues to your collection, you need to be logged into your Key
 
 3. Tap the grading that best describes your issue. You can tap the circled "i" to the right of each grade to learn more. Select Detailed Grading (Not covered in this guide) to answer a series of questions  to determine a more accurate grading. 
 <img src="https://github.com/savastaa/Portfolio/blob/main/Own%20Issue%202.jpg?raw=true" width="40%" height="40%" />
-  
-  
-  
+
 The issue is now part of your collection.
 
 ***
 
 ## How to save wanted issues
+
+### Prerequisites
+
+To be able to save wanted issues, you need to be logged into your Key Collector account.
+
+### Steps
+
+1. Search for the issue you want to add to your Wanted Issues (You can use [How to search for comics?](https://github.com/savastaa/Portfolio/wiki/Getting-Started-With-Key-Collector#How-to-search-for-comics) for reference)
+2. Tap the empty heart where it says Want
+
+The issue is now part of your Wanted Issues. 
+
+To see your Wanted Issues tap the Collection icon on the bottom footer. 
 
 ***
 
