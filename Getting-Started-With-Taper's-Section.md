@@ -5,7 +5,7 @@ In this topic you will learn how to get started with Taper's Section. Here are t
 1. [What is Taper's Section?](#what-is-tapers-section-and-what-is-it-used-for)
 2. [How to browse artists?](#How-to-browse-artists)
 3. [How to listen to shows?](#How-to-listen-to-shows)
-4. [How to favorite artists/shows?](#How-to-favorite-artists/shows)
+4. [How to favorite artists and shows?](#How-to-favorite-artists-and-shows)
 5. [How to download shows for offline listening?](#How-to-download-shows-for-offline-listening)
 
 ## What is Taper's Section and what is it used for?
@@ -69,7 +69,7 @@ To be able to listen to shows, you need to be logged into your Taper's Section a
 
 ***
 
-## How to favorite artists/shows
+## How to favorite artists and shows
 
 Saving your favorite artists allows you to access them from a special menu.
 
