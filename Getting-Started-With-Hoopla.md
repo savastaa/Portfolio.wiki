@@ -6,8 +6,7 @@ In this topic you will learn how to get started with Hoopla. Here are the featur
 2. [How to add your library card?](#how-to-add-your-library-card)
 3. [How to search for digital materials?](#how-to-search-for-digital-materials?)
 4. [How to borrow digital materials?](#how-to-borrow-digital-materials)
-5.
-6.
+5. [How to return digital materials?](#-how-to-return-digital-materials)
 
 ## What is Hoopla and what is it used for?
 
@@ -16,3 +15,5 @@ In this topic you will learn how to get started with Hoopla. Here are the featur
 ## How to search for digital materials
 
 ## How to borrow digital materials
+
+## How to return digital materials
