@@ -17,3 +17,13 @@ In this topic you will learn how to get started with Hoopla. Here are the featur
 ## How to borrow digital materials
 
 ## How to return digital materials
+
+***
+
+## Summary
+
+Thanks to Hoopla, you can enjoy books, audiobooks, comic books, and more on your phone and tablet. New books are regularly added. 
+
+**Need help with something?**
+
+Contact [savastaa29@gmail.com](mailto:savastaa29@gmail.com)
