@@ -10,11 +10,11 @@ In this topic you will learn how to get started with Hoopla. Here are the featur
 
 ## What is Hoopla and what is it used for?
 
-Hoopla is a mobile application that BLANK. It allows its users to:
+Hoopla is a mobile application that provides a digital library experience. It allows its users to:
 
-*
-* 
-* 
+* borrow digital materials including books, audio books, comics, etc.
+* download digital materials for offline use
+* sync borrows across multiple devices
 
 and many more options.
 
