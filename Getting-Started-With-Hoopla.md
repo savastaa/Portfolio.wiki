@@ -10,11 +10,19 @@ In this topic you will learn how to get started with Hoopla. Here are the featur
 
 ## What is Hoopla and what is it used for?
 
+***
+
 ## How to add your library card
+
+***
 
 ## How to search for digital materials
 
+***
+
 ## How to borrow digital materials
+
+***
 
 ## How to return digital materials
 
