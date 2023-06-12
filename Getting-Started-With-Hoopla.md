@@ -4,7 +4,7 @@ In this topic you will learn how to get started with Hoopla. Here are the featur
 
 1. [What is Hoopla?](#what-is-hoopla-and-what-is-it-used-for)
 2. [How to add your library card?](how-to-add-your-library-card)
-3.
+3. [How to borrow digital materials?](how-to-borrow-digital-materials)
 4.
 5.
 6.
