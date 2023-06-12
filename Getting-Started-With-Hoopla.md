@@ -10,6 +10,14 @@ In this topic you will learn how to get started with Hoopla. Here are the featur
 
 ## What is Hoopla and what is it used for?
 
+Hoopla is a mobile application that BLANK. It allows its users to:
+
+*
+* 
+* 
+
+and many more options.
+
 ## How to add your library card
 
 ### Prerequisites
