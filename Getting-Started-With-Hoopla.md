@@ -52,7 +52,7 @@ and many more options.
 
 ## Summary
 
-Thanks to Hoopla, you can enjoy books, audiobooks, comic books, and more on your phone and tablet. New books are regularly added. 
+Thanks to Hoopla, you can enjoy books, audio books, comic books, and more on your phone and tablet. New materials are regularly added. 
 
 **Need help with something?**
 
