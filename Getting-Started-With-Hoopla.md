@@ -42,7 +42,7 @@ To be able to borrow digital materials you must be logged into your Hoopla accou
 
 ### Steps
 
-1. Search for the title you want to borrow. (You can use [How to search for digital mateirals?](https://github.com/savastaa/Portfolio/wiki/Getting-Started-With-Hoopla#how-to-search-for-digital-materials?) for reference)
+1. Search for the title you want to borrow. (You can use [How to search for digital materials?](https://github.com/savastaa/Portfolio/wiki/Getting-Started-With-Hoopla#how-to-search-for-digital-materials?) for reference)
 
 ***
 
