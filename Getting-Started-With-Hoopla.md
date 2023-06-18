@@ -3,25 +3,25 @@
 In this topic you will learn how to get started with Hoopla. Here are the features this guide is going to cover:
 
 1. [What is Hoopla?](#what-is-hoopla-and-what-is-it-used-for)
-2. [How to search for digital materials?](#how-to-search-for-digital-materials)
-3. [How to borrow digital materials?](#how-to-borrow-digital-materials)
-4. [How to return digital materials?](#-how-to-return-digital-materials)
+2. [How to search for titles?](#how-to-search-for-titles)
+3. [How to borrow titles?](#how-to-borrow-titles)
+4. [How to return titles?](#-how-to-return-titles)
 
 ## What is Hoopla and what is it used for?
 
 Hoopla is a mobile application that provides a digital library experience. It allows its users to:
 
-* search your library's digital collection of materials
+* search your library's digital collection of titles
 * borrow books, audio books, comics, etc.
-* download digital materials for offline use
+* download titles for offline use
 
 and many more options.
 
-## How to search for digital materials
+## How to search for titles
 
 ### Prerequisites
 
-To be able to search for digital materials you must be logged into your Hoopla account. You must also have an active library card linked your account. 
+To be able to search for titles you must be logged into your Hoopla account. You must also have an active library card linked your account. 
 
 ### Steps
 
@@ -34,19 +34,19 @@ Your search results will appear. Slide your finger up and down the screen to scr
 
 ***
 
-## How to borrow digital materials
+## How to borrow titles
 
 ### Prerequisites
 
-To be able to borrow digital materials you must be logged into your Hoopla account. You must also have an active library card linked your account. 
+To be able to borrow titles you must be logged into your Hoopla account. You must also have an active library card linked your account. 
 
 ### Steps
 
-1. Search for the title you want to borrow. (You can use [How to search for digital materials?](https://github.com/savastaa/Portfolio/wiki/Getting-Started-With-Hoopla#how-to-search-for-digital-materials) for reference)
+1. Search for the title you want to borrow. (You can use [How to search for titles?](https://github.com/savastaa/Portfolio/wiki/Getting-Started-With-Hoopla#how-to-search-for-titles) for reference)
 
 ***
 
-## How to return digital materials
+## How to return titles
 
 ### Prerequisites
 
@@ -56,7 +56,7 @@ To be able to borrow digital materials you must be logged into your Hoopla accou
 
 ## Summary
 
-Thanks to Hoopla, you can enjoy books, audio books, comic books, and more on your phone and tablet. New materials are regularly added. 
+Thanks to Hoopla, you can enjoy books, audio books, comic books, and more on your phone and tablet. New titles are regularly added. 
 
 **Need help with something?**
 
