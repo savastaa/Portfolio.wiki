@@ -39,6 +39,12 @@ Your search results will appear. Slide your finger up and down the screen to scr
 
 ## How to borrow titles
 
+### Concepts
+
+## Instant Borrows. Flex Borrows
+
+
+
 ### Prerequisites
 
 To be able to borrow titles you must:
