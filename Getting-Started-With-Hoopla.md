@@ -41,11 +41,18 @@ Your search results will appear. Slide your finger up and down the screen to scr
 
 ### Prerequisites
 
-To be able to borrow titles you must be logged into your Hoopla account. You must also have an active library card linked your account. 
+To be able to borrow titles you must:
+
+* be logged into your Hoopla account
+* have an active library card linked to your account
+* have at least one Instant or Flex borrow for the current month
 
 ### Steps
 
 1. Search for the title you want to borrow. (You can use [How to search for titles?](https://github.com/savastaa/Portfolio/wiki/Getting-Started-With-Hoopla#how-to-search-for-titles) for reference)
+2. Tap Borrow 
+
+The title is now part of your Borrowed collection. 
 
 ***
 
