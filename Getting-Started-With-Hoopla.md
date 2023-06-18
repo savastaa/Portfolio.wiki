@@ -3,7 +3,7 @@
 In this topic you will learn how to get started with Hoopla. Here are the features this guide is going to cover:
 
 1. [What is Hoopla?](#what-is-hoopla-and-what-is-it-used-for)
-2. [How to add your library card?](#how-to-add-your-library-card)
+2. [How to add a new library card?](#how-to-add-a=new-library-card)
 3. [How to search for digital materials?](#how-to-search-for-digital-materials?)
 4. [How to borrow digital materials?](#how-to-borrow-digital-materials)
 5. [How to return digital materials?](#-how-to-return-digital-materials)
@@ -12,17 +12,24 @@ In this topic you will learn how to get started with Hoopla. Here are the featur
 
 Hoopla is a mobile application that provides a digital library experience. It allows its users to:
 
-* borrow digital materials including books, audio books, comics, etc.
+* search your library's digital collection of materials
+* borrow books, audio books, comics, etc.
 * download digital materials for offline use
-* sync borrows across multiple devices
 
 and many more options.
 
-## How to add your library card
+## How to add a new library card
 
 ### Prerequisites
 
+To be able to add a new library card, you need to be logged into your Hoopla account.
+
 ### Steps
+
+1. Open the Hoopla application.
+2. Tap on the footer of the main menu, where it says "Settings"
+3. Slide your finger up the screen to scroll to Library Card
+4. Tap the 
 
 ***
 
