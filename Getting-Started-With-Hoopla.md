@@ -3,7 +3,7 @@
 In this topic you will learn how to get started with Hoopla. Here are the features this guide is going to cover:
 
 1. [What is Hoopla?](#what-is-hoopla-and-what-is-it-used-for)
-2. [How to search for digital materials?](#how-to-search-for-digital-materials?)
+2. [How to search for digital materials?](#how-to-search-for-digital-materials)
 3. [How to borrow digital materials?](#how-to-borrow-digital-materials)
 4. [How to return digital materials?](#-how-to-return-digital-materials)
 
