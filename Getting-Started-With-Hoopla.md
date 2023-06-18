@@ -21,7 +21,10 @@ and many more options.
 
 ### Prerequisites
 
-To be able to search for titles you must be logged into your Hoopla account. You must also have an active library card linked your account. 
+To be able to search for titles you must:
+
+* be logged into your Hoopla account
+* have an active library card linked to your account
 
 ### Steps
 
