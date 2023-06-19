@@ -48,16 +48,18 @@ TABLE!!!
 <html><body>
 <!--StartFragment-->
 
-Borrow Type | Per Month | Reusable
--- | -- | --
-Instant | 8 | No
-Flex | 5 | Yes
+Borrow Type | Per Month | Reusable | Immediately Available
+-- | -- | -- | --
+Instant | 8 | No | Yes
+Flex | 5 | Yes | *
 
 <!--EndFragment-->
 </body></html>
 
 <!--EndFragment-->
 </body></html>
+
+*If no copies of a Flex title your library owns are available, you can place a Hold to reserve your place in line. 
 
 ### Prerequisites
 
