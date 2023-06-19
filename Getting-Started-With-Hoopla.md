@@ -41,15 +41,17 @@ Your search results will appear. Slide your finger up and down the screen to scr
 
 ### Concepts
 
-## Instant Borrows versus Flex Borrows]
+## Instant Borrows versus Flex Borrows
+
+Hoopla provides users with two different types of borrowing.
 
 <html><body>
 <!--StartFragment-->
 
-Borrow Type | Per Month | Reusable | Immediately Available
+Borrow Type | Per Month | Reusable | Simultaneous Usage
 -- | -- | -- | --
-Instant | 8 | No | Yes
-Flex | 5 | Yes | *
+Instant | Determined by Library | No | Yes
+Flex | Determined by Library | Yes | No
 
 <!--EndFragment-->
 </body></html>
