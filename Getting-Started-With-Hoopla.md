@@ -41,7 +41,7 @@ Your search results will appear. Slide your finger up and down the screen to scr
 
 ### Concepts
 
-## Instant Borrows versus Flex Borrows
+## Instant Borrows versus Flex Borrows]
 
 <html><body>
 <!--StartFragment-->
