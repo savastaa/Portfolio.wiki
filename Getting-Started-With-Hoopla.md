@@ -89,16 +89,16 @@ To be able to return titles you must:
 
 1. Open the Hoopla application.
 2. Tap on the footer of the main menu, where it says "My hoopla"
-<img src="https://raw.githubusercontent.com/savastaa/Portfolio/d5a5e7126a73169452cfcb404917254cff9cd7fc/Return%20%20point5.jpg" width="25%" height="25%" />
+<img src="https://raw.githubusercontent.com/savastaa/Portfolio/d5a5e7126a73169452cfcb404917254cff9cd7fc/Return%20%20point5.jpg" width="35%" height="35%" />
 
 3. Select a borrowed title
-<img src="https://github.com/savastaa/Portfolio/blob/main/Return.jpg?raw=true" width="25%" height="25%" />
+<img src="https://github.com/savastaa/Portfolio/blob/main/Return.jpg?raw=true" width="35%" height="35%" />
 
 4. Tap Return
-<img src="https://raw.githubusercontent.com/savastaa/Portfolio/0e4237c76c2e9b88fb2ccfa87ff65569eb6e3476/Return%202.jpg" width="25%" height="25%" />
+<img src="https://raw.githubusercontent.com/savastaa/Portfolio/0e4237c76c2e9b88fb2ccfa87ff65569eb6e3476/Return%202.jpg" width="35%" height="35%" />
 
 5. Tap Return on the next screen
-<img src="https://raw.githubusercontent.com/savastaa/Portfolio/0e4237c76c2e9b88fb2ccfa87ff65569eb6e3476/Return%203.jpg" width="25%" height="25%" />
+<img src="https://raw.githubusercontent.com/savastaa/Portfolio/0e4237c76c2e9b88fb2ccfa87ff65569eb6e3476/Return%203.jpg" width="35%" height="35%" />
 
 The title has now been returned to your library. 
 
