@@ -89,7 +89,7 @@ To be able to return titles you must:
 
 1. Open the Hoopla application.
 2. Tap on the footer of the main menu, where it says "My hoopla"
-<img src="" width="25%" height="25%" />
+<img src="https://raw.githubusercontent.com/savastaa/Portfolio/d5a5e7126a73169452cfcb404917254cff9cd7fc/Return%20%20point5.jpg" width="25%" height="25%" />
 
 3. Select a borrowed title
 <img src="https://github.com/savastaa/Portfolio/blob/main/Return.jpg?raw=true" width="25%" height="25%" />
