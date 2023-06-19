@@ -92,7 +92,7 @@ To be able to return titles you must:
 <img src="" width="25%" height="25%" />
 
 3. Select a borrowed title
-<img src="" width="25%" height="25%" />
+<img src="https://github.com/savastaa/Portfolio/blob/main/Return.jpg?raw=true" width="25%" height="25%" />
 
 4. Tap Return
 <img src="https://raw.githubusercontent.com/savastaa/Portfolio/0e4237c76c2e9b88fb2ccfa87ff65569eb6e3476/Return%202.jpg" width="25%" height="25%" />
