@@ -48,7 +48,7 @@ Hoopla provides users with two different types of borrowing.
 <html><body>
 <!--StartFragment-->
 
-Borrow Type | # Per Month | Reusable | Simultaneous Use
+Borrow Type | # Per Month | Reusable | Simultaneous Use*
 -- | -- | -- | --
 Instant | Determined by Library | No | Yes
 Flex | Determined by Library | Yes | No
