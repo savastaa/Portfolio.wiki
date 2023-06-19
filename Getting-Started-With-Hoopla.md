@@ -81,7 +81,7 @@ To be able to return titles you must:
 
 * be logged into your Hoopla account
 * have an active library card linked to your account
-* have at least one title borrowed (You can use [How to return titles?](https://github.com/savastaa/Portfolio/wiki/Getting-Started-With-Hoopla#how-to-search-for-titles) for reference)
+* have at least one title borrowed (You can use [How to borrow titles?](https://github.com/savastaa/Portfolio/wiki/Getting-Started-With-Hoopla#how-to-borrow-titles) for reference)
 
 
 
