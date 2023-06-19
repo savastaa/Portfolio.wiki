@@ -30,7 +30,7 @@ To be able to search for titles you must:
 
 1. Open the Hoopla application
 2. Tap on the footer of the main menu, where it says "Search"
-3.Tap your finger on the search field at the top of the screen
+3. Tap your finger on the search field at the top of the screen
 4. Type in your search and press Enter or Return on your device's keyboard
 
 Your search results will appear. Slide your finger up and down the screen to scroll through search results. Press a title to see more options and information. 
@@ -81,7 +81,7 @@ To be able to return titles you must:
 
 * be logged into your Hoopla account
 * have an active library card linked to your account
-* have at least one title borrowed (You can use [How to borrow titles?](https://github.com/savastaa/Portfolio/wiki/Getting-Started-With-Hoopla#how-to-search-for-titles) for reference)
+* have at least one title borrowed (You can use [How to return titles?](https://github.com/savastaa/Portfolio/wiki/Getting-Started-With-Hoopla#how-to-search-for-titles) for reference)
 
 
 
