@@ -59,7 +59,7 @@ Flex | 5 | Yes | *
 <!--EndFragment-->
 </body></html>
 
-*If no copies of a Flex title your library owns are available, you can place a Hold to reserve your place in line. 
+*: If no copies of a Flex title your library owns are available, you can place a Hold to reserve your place in line. 
 
 ### Prerequisites
 
