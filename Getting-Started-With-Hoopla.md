@@ -5,7 +5,7 @@ In this topic you will learn how to get started with Hoopla. Here are the featur
 1. [What is Hoopla?](#what-is-hoopla-and-what-is-it-used-for)
 2. [How to search for titles?](#how-to-search-for-titles)
 3. [How to borrow titles?](#how-to-borrow-titles)
-4. [How to return titles?](#-how-to-return-titles)
+4. [How to return titles?](#how-to-return-titles)
 
 ## What is Hoopla and what is it used for?
 
