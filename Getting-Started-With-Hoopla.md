@@ -83,10 +83,14 @@ To be able to return titles you must:
 * have an active library card linked to your account
 * have at least one title borrowed (You can use [How to borrow titles?](https://github.com/savastaa/Portfolio/wiki/Getting-Started-With-Hoopla#how-to-borrow-titles) for reference)
 
-
-
-
 ### Steps
+
+1. Open the Hoopla application.
+2. Tap on the footer of the main menu, where it says "My hoopla"
+3. Select a borrowed title
+4. Tap Return
+
+The title has now been returned to your library. 
 
 ***
 
