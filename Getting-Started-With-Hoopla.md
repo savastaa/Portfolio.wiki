@@ -50,8 +50,8 @@ TABLE!!!
 
 Borrow Type | Per Month | Reusable
 -- | -- | --
-Instant |  | 
-Flex |  | 
+Instant | 8 | No
+Flex | 5 | Yes
 
 <!--EndFragment-->
 </body></html>
