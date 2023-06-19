@@ -43,8 +43,6 @@ Your search results will appear. Slide your finger up and down the screen to scr
 
 ## Instant Borrows versus Flex Borrows
 
-TABLE!!!
-
 <html><body>
 <!--StartFragment-->
 
