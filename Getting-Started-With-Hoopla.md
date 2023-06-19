@@ -45,6 +45,17 @@ Your search results will appear. Slide your finger up and down the screen to scr
 
 TABLE!!!
 
+<html><body>
+<!--StartFragment-->
+
+Borrow Type | Instant | Flex
+-- | -- | --
+Instant | 1, 3 | 2, 3
+Flex | 1, 4 | 2, 4
+
+<!--EndFragment-->
+</body></html>
+
 ### Prerequisites
 
 To be able to borrow titles you must:
