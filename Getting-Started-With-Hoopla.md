@@ -48,10 +48,13 @@ TABLE!!!
 <html><body>
 <!--StartFragment-->
 
-Borrow Type | Instant | Flex
+Borrow Type | Per Month | Reusable
 -- | -- | --
-Instant | 1, 3 | 2, 3
-Flex | 1, 4 | 2, 4
+Instant |  | 
+Flex |  | 
+
+<!--EndFragment-->
+</body></html>
 
 <!--EndFragment-->
 </body></html>
