@@ -30,10 +30,10 @@ To be able to search for titles you must:
 
 1. Open the Hoopla application
 2. Tap on the footer of the main menu, where it says "Search"
-<img src="" width="35%" height="35%" />
+<img src="https://raw.githubusercontent.com/savastaa/Portfolio/61e8431d770cb3b4094821304277bea8a1b12b57/search%201.jpg" width="35%" height="35%" />
 
 3. Tap your finger on the search field at the top of the screen
-<img src="" width="35%" height="35%" />
+<img src="https://raw.githubusercontent.com/savastaa/Portfolio/61e8431d770cb3b4094821304277bea8a1b12b57/search%202.jpg" width="35%" height="35%" />
 
 4. Type in your search and press Enter or Return on your device's keyboard
 
@@ -73,8 +73,12 @@ To be able to borrow titles you must:
 ### Steps
 
 1. Search for the title you want to borrow. (You can use [How to search for titles?](https://github.com/savastaa/Portfolio/wiki/Getting-Started-With-Hoopla#how-to-search-for-titles) for reference)
+
 2. Tap Borrow 
-<img src="" width="35%" height="35%" />
+<img src="https://github.com/savastaa/Portfolio/blob/main/Borrow.jpg?raw=true" width="35%" height="35%" />
+
+3. Tap Borrow Title
+<img src="https://github.com/savastaa/Portfolio/blob/main/Borrow%202.jpg?raw=true" width="35%" height="35%" />
 
 The title is now part of your Borrowed collection. 
 
