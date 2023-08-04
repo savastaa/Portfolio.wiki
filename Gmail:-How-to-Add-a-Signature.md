@@ -8,7 +8,6 @@ To add a signature you must be logged into your Gmail account.
 
 ### Steps
 
-1. Go to the settings menu in the top right corner > See all settings
-
+1. Go to the settings menu in the top right corner reprsented by the ![](https://github.com/savastaa/Portfolio/blob/main/Capture.JPG?raw=true) symbol.
 
 2. Select "See all settings" on the Quick settings menu
