@@ -13,3 +13,6 @@ To add a signature you must be logged into your Gmail account.
 2. Select ![](https://github.com/savastaa/Portfolio/blob/main/Capture%202.JPG?raw=true) on the Quick settings menu.
 
 3. Scroll down the menu to ![](https://github.com/savastaa/Portfolio/blob/main/g%20cap.JPG?raw=true) and select ![](https://raw.githubusercontent.com/savastaa/Portfolio/eb03d7e4aefa304d5bffc0d3a286d93c2df14c21/g%20cap%202.JPG)
+
+4. Enter a name for your new signature in the pop up window.
+![](https://raw.githubusercontent.com/savastaa/Portfolio/cbc6b2f0b05894b5123a5f44e11e77733c3ee3f4/g%20cap%203.JPG)
