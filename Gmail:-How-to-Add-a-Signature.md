@@ -20,7 +20,8 @@ To add a signature you must be logged into your Gmail account.
 5. Type your signature in the text box to the right of your signature's name. 
 ![](https://raw.githubusercontent.com/savastaa/Portfolio/8cb6eb007dfb6899b2ada20731453217b7eb8825/Gapture%205.JPG)
 
-6. Scroll down to the bottom of the Settings menu and click 
+6. Scroll down to the bottom of the Settings menu and click ![](https://raw.githubusercontent.com/savastaa/Portfolio/99c19154d7d2588eb45b505f4647262b1344332d/Capture6.JPG)
 
 ### Results
 
+Your new signature will appear at the bottom of outgoing emails.  
