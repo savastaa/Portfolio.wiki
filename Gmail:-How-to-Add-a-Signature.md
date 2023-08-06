@@ -18,3 +18,4 @@ To add a signature you must be logged into your Gmail account.
 ![](https://raw.githubusercontent.com/savastaa/Portfolio/cbc6b2f0b05894b5123a5f44e11e77733c3ee3f4/g%20cap%203.JPG)
 
 5. Type your signature in the text box to the right of your signature's name. 
+![](https://raw.githubusercontent.com/savastaa/Portfolio/8cb6eb007dfb6899b2ada20731453217b7eb8825/Gapture%205.JPG)
