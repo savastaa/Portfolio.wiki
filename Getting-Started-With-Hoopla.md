@@ -35,7 +35,7 @@ To be able to search for titles you must:
 3. Tap your finger on the search field at the top of the screen
 <img src="https://raw.githubusercontent.com/savastaa/Portfolio/61e8431d770cb3b4094821304277bea8a1b12b57/search%202.jpg" width="35%" height="35%" />
 
-4. Type in your search and press Enter or Return on your device's keyboard
+4. Input your search and press Enter or Return on your device's keyboard
 
 Your search results will appear. Slide your finger up and down the screen to scroll through search results. Press a title to see more options and information. 
 
